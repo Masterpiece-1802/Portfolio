@@ -940,7 +940,9 @@ function getVantaColors(theme) {
   };
 }
 
-function initVanta() {
+let vantaDotsLoaded = false;
+
+function initVantaNet() {
   if (typeof VANTA === "undefined" || typeof THREE === "undefined") return;
   const colors = getVantaColors(currentTheme);
 
@@ -965,28 +967,54 @@ function initVanta() {
       });
     }
   } catch (e) {}
+}
+
+function initVantaDots() {
+  if (typeof VANTA === "undefined" || typeof THREE === "undefined") return;
+  const aboutEl = document.getElementById("particles-about");
+  if (!aboutEl || !VANTA.DOTS) return;
+  const colors = getVantaColors(currentTheme);
 
   try {
     if (vantaDotsInstance) vantaDotsInstance.destroy();
-    const aboutEl = document.getElementById("particles-about");
-    if (aboutEl && VANTA.DOTS) {
-      vantaDotsInstance = VANTA.DOTS({
-        el: aboutEl,
-        mouseControls: true,
-        touchControls: true,
-        gyroControls: false,
-        minHeight: 200.0,
-        minWidth: 200.0,
-        scale: 1.0,
-        scaleMobile: 1.0,
-        color: colors.dotsColor1,
-        color2: colors.dotsColor2,
-        backgroundColor: colors.dotsBg,
-        size: 3.0,
-        spacing: 42.0,
-      });
-    }
+    vantaDotsInstance = VANTA.DOTS({
+      el: aboutEl,
+      mouseControls: true,
+      touchControls: true,
+      gyroControls: false,
+      minHeight: 200.0,
+      minWidth: 200.0,
+      scale: 1.0,
+      scaleMobile: 1.0,
+      color: colors.dotsColor1,
+      color2: colors.dotsColor2,
+      backgroundColor: colors.dotsBg,
+      size: 3.0,
+      spacing: 42.0,
+    });
+    vantaDotsLoaded = true;
   } catch (e) {}
+}
+
+function initVanta() {
+  initVantaNet();
+  // Lazy-init second WebGL canvas only when user approaches #about
+  const aboutEl = document.getElementById("particles-about");
+  if (!aboutEl) return;
+  if ("IntersectionObserver" in window) {
+    const obs = new IntersectionObserver(
+      (entries, observer) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          initVantaDots();
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "300px 0px" }
+    );
+    obs.observe(aboutEl);
+  } else {
+    initVantaDots();
+  }
 }
 
 function updateVantaTheme() {
@@ -1010,7 +1038,8 @@ function updateVantaTheme() {
   } catch (e) {
     updated = false;
   }
-  if (!updated) initVanta();
+  if (!updated && vantaNetInstance) initVantaNet();
+  if (vantaDotsLoaded && !vantaDotsInstance) initVantaDots();
 }
 
 /* ---------- Theme Switcher ---------- */
@@ -1082,7 +1111,7 @@ function runTypeWriter() {
 }
 
 /* ---------- Language Switcher (i18n) ---------- */
-function applyLanguage(lang, persist = true) {
+function applyLanguage(lang, persist = true, skipDomIfEnglish = false) {
   if (!TRANSLATIONS[lang]) lang = "en";
   currentLang = lang;
   const dict = TRANSLATIONS[lang];
@@ -1090,18 +1119,20 @@ function applyLanguage(lang, persist = true) {
   document.documentElement.setAttribute("lang", lang);
   document.title = dict.page_title;
 
-  document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.getAttribute("data-i18n");
-    if (dict[key] !== undefined) el.innerHTML = dict[key];
-  });
+  if (!(skipDomIfEnglish && lang === "en")) {
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
 
-  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
-    const key = el.getAttribute("data-i18n-placeholder");
-    if (dict[key] !== undefined) {
-      el.setAttribute("placeholder", dict[key]);
-      el.setAttribute("aria-label", dict[key]);
-    }
-  });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (dict[key] !== undefined) {
+        el.setAttribute("placeholder", dict[key]);
+        el.setAttribute("aria-label", dict[key]);
+      }
+    });
+  }
 
   const moreAchievements = document.getElementById("moreAchievements");
   const toggleBtn = document.getElementById("toggleAchievements");
@@ -1260,28 +1291,40 @@ function setupProjectModal() {
   });
 }
 
-/* ---------- Scroll Progress, Reveal Choreography & Counters ---------- */
+/* ---------- Scroll Progress, Header State, Reveal Choreography & Counters ---------- */
 function setupScrollAnimations() {
   const progressBar = document.getElementById("scrollProgress");
+  const header = document.getElementById("header");
+  let maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
   let ticking = false;
 
-  function updateProgress() {
+  const recalcMaxScroll = () => {
+    maxScroll = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  };
+  window.addEventListener("resize", recalcMaxScroll, { passive: true });
+  window.addEventListener("load", recalcMaxScroll, { passive: true });
+
+  function onScrollFrame() {
+    const scrollTop = window.scrollY;
     if (progressBar) {
-      const scrollTop = window.scrollY;
-      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
       const pct = maxScroll > 0 ? Math.min(100, (scrollTop / maxScroll) * 100) : 0;
       progressBar.style.width = `${pct}%`;
     }
+    if (header) header.classList.toggle("scrolled", scrollTop > 50);
     ticking = false;
   }
 
-  window.addEventListener("scroll", () => {
-    if (!ticking) {
-      requestAnimationFrame(updateProgress);
-      ticking = true;
-    }
-  });
-  updateProgress();
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        requestAnimationFrame(onScrollFrame);
+        ticking = true;
+      }
+    },
+    { passive: true }
+  );
+  onScrollFrame();
 
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const revealEls = document.querySelectorAll("[data-reveal]");
@@ -1375,32 +1418,67 @@ function setupInteractiveDepth() {
 
   const cursorGlow = document.getElementById("cursorGlow");
   if (cursorGlow) {
-    document.addEventListener("pointermove", (e) => {
-      cursorGlow.style.opacity = "0.75";
-      cursorGlow.style.left = `${e.clientX}px`;
-      cursorGlow.style.top = `${e.clientY}px`;
-    });
+    let glowX = -999;
+    let glowY = -999;
+    let glowRaf = false;
+    document.addEventListener(
+      "pointermove",
+      (e) => {
+        glowX = e.clientX;
+        glowY = e.clientY;
+        if (!glowRaf) {
+          glowRaf = true;
+          requestAnimationFrame(() => {
+            cursorGlow.style.opacity = "0.75";
+            cursorGlow.style.transform = `translate3d(${glowX}px, ${glowY}px, 0) translate(-50%, -50%)`;
+            glowRaf = false;
+          });
+        }
+      },
+      { passive: true }
+    );
     document.addEventListener("pointerleave", () => {
       cursorGlow.style.opacity = "0";
     });
   }
 
   document.querySelectorAll(".spotlight-card").forEach((card) => {
-    card.addEventListener("pointermove", (e) => {
-      const rect = card.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      card.style.setProperty("--mx", `${x}px`);
-      card.style.setProperty("--my", `${y}px`);
+    let cachedRect = null;
+    let rafId = false;
+    let lastX = 0;
+    let lastY = 0;
 
-      if (card.classList.contains("tilt-card")) {
-        const rotateY = ((x / rect.width) - 0.5) * 6;
-        const rotateX = ((y / rect.height) - 0.5) * -6;
-        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
-      }
+    card.addEventListener("pointerenter", () => {
+      cachedRect = card.getBoundingClientRect();
     });
 
+    card.addEventListener(
+      "pointermove",
+      (e) => {
+        if (!cachedRect) cachedRect = card.getBoundingClientRect();
+        lastX = e.clientX;
+        lastY = e.clientY;
+        if (rafId) return;
+        rafId = true;
+        requestAnimationFrame(() => {
+          const x = lastX - cachedRect.left;
+          const y = lastY - cachedRect.top;
+          card.style.setProperty("--mx", `${x}px`);
+          card.style.setProperty("--my", `${y}px`);
+
+          if (card.classList.contains("tilt-card")) {
+            const rotateY = (x / cachedRect.width - 0.5) * 6;
+            const rotateX = (y / cachedRect.height - 0.5) * -6;
+            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+          }
+          rafId = false;
+        });
+      },
+      { passive: true }
+    );
+
     card.addEventListener("pointerleave", () => {
+      cachedRect = null;
       if (card.classList.contains("tilt-card")) {
         card.style.transform = "";
       }
@@ -1410,7 +1488,7 @@ function setupInteractiveDepth() {
 
 /* ---------- Initialize Everything ---------- */
 document.addEventListener("DOMContentLoaded", () => {
-  applyLanguage(currentLang, false);
+  applyLanguage(currentLang, false, true);
   setupAutoScrollingSkills();
   setupProjectFilters();
   setupCertificateModal();
@@ -1449,11 +1527,6 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
-
-  const header = document.getElementById("header");
-  window.addEventListener("scroll", () => {
-    if (header) header.classList.toggle("scrolled", window.scrollY > 50);
-  });
 
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const navLinks = document.getElementById("navLinks");
@@ -1529,7 +1602,11 @@ document.addEventListener("DOMContentLoaded", () => {
 window.addEventListener("load", () => {
   const loader = document.getElementById("loading");
   if (loader) {
-    setTimeout(() => loader.classList.add("hidden"), 300);
+    requestAnimationFrame(() => loader.classList.add("hidden"));
   }
-  initVanta();
+  if ("requestIdleCallback" in window) {
+    requestIdleCallback(initVanta, { timeout: 1200 });
+  } else {
+    setTimeout(initVanta, 0);
+  }
 });
