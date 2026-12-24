@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Mohit Shirsath tech logo">
+  <defs>
+    <linearGradient id="cyberGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d9ff"/>
+      <stop offset="55%" stop-color="#4895ef"/>
+      <stop offset="100%" stop-color="#9d4edd"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1120"/>
+      <stop offset="100%" stop-color="#07070d"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark rounded square backing -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="url(#cyberGrad)" stroke-width="2.5"/>
+  <!-- Futuristic hexagonal cyber frame -->
+  <polygon points="32,8 52,19.5 52,44.5 32,56 12,44.5 12,19.5" fill="none" stroke="url(#cyberGrad)" stroke-width="2.5" stroke-linejoin="round" opacity="0.92"/>
+  <!-- Left & right angular code chevrons (no letter M) -->
+  <polyline points="26,24 18,32 26,40" fill="none" stroke="#00d9ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="38,24 46,32 38,40" fill="none" stroke="#9d4edd" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Central futuristic diagonal slash & diamond core node -->
+  <line x1="35" y1="21" x2="29" y2="43" stroke="url(#cyberGrad)" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="14" r="2.2" fill="#00d9ff"/>
+  <circle cx="32" cy="50" r="2.2" fill="#9d4edd"/>
+</svg>

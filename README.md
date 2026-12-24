@@ -1,142 +1,68 @@
-# 🌐 Mohit Raju Shirsath – Personal Portfolio Website
+# Mohit Raju Shirsath — Personal Portfolio Website
 
-This repository contains the source code for my **personal portfolio website**, built to showcase my professional journey, technical skills, projects, achievements, and certifications.
+Personal portfolio showcasing my experience in **Oracle JDE CNC at LTM** (formerly LTIMindtree), my Udyam-registered independent web studio **Rupraj**, live projects, technical skills, and national achievements.
 
-The website is designed with a strong focus on **performance, modern UI/UX, SEO optimization, and production readiness**, using only **HTML, CSS, and Vanilla JavaScript**, enhanced with **Three.js and Vanta.js animations**.
-
----
-
-## 🔗 Live Website
-
-👉 https://mohitshirsath.pages.dev
+Built with **HTML5, CSS3, and Vanilla JavaScript**, enhanced with **Three.js + Vanta.js** animations, full **Dark / Light theming**, and **English / हिन्दी / मराठी** language switching.
 
 ---
 
-## ✨ Highlights
+## Live Website
 
-### 🎨 Design & User Experience
-
-- Modern dark-themed futuristic UI
-- Smooth animations and transitions
-- Fully responsive for desktop, tablet, and mobile
-- Animated hero section using Vanta.js
-- Auto-scrolling skills showcase
-- Certificate preview modal
-- Floating resume download button
-
-### ⚙️ Technical Features
-
-- Pure HTML, CSS, and JavaScript (no frameworks)
-- Three.js + Vanta.js for WebGL-based backgrounds
-- Modular and scalable CSS using variables
-- Font Awesome icons and Google Fonts
-- Clean, readable, and maintainable codebase
-
-### 🔍 SEO & Performance
-
-- Advanced SEO meta tags
-- Open Graph and Twitter Card support
-- Schema.org JSON-LD structured data
-- Asset preloading and preconnect optimizations
-- Optimized for Lighthouse performance audits
+https://mohitshirsath.pages.dev
 
 ---
 
-## 🗂️ Project Structure
+## Highlights
+
+- **Futuristic Dark & Light Themes** — Opens in dark mode by default with an instant light/dark toggle (persisted in `localStorage`) and reactive Vanta.js backgrounds.
+- **Multilingual (EN / HI / MR)** — Full client-side switching between English (default), Hindi (`हिन्दी`), and Marathi (`मराठी`) with `Noto Sans Devanagari` typography.
+- **Custom Geometric Tech Logo & Favicon Suite** — Scalable inline SVG logo + `favicon.svg`, multi-size `favicon.ico`, PNG app icons, and updated `site.webmanifest`.
+- **Enhanced Projects Showcase** — Filterable cards with custom banners, status indicators, and live links for:
+  - [Rupraj](https://rupraj.co.in) — Independent Web Studio (MSME Udyam `UDYAM-MH-23-0456834`)
+  - [WishSite](https://wishsite.in) — Interactive celebration wish-sites platform
+  - [Prem Foundation Nashik](https://premfoundation.co.in) — NGO community & elderly care website
+  - [Happitude](https://happitude.pages.dev) — Happiness quiz & mental wellness web app
+  - [VerseCraft](https://versecraft.vercel.app) — Creative music collaboration platform
+- **SEO & Rich Results** — Google Search Console verification tags, canonical URL, `hreflang` alternates, Open Graph & Twitter Cards, unified Schema.org JSON-LD `@graph` (`WebSite`, `ProfilePage`, `Person`, `Organization`, `ItemList`, `BreadcrumbList`, `FAQPage`), `robots.txt`, and `sitemap.xml`.
+
+---
+
+## Project Structure
 
 ```text
 .
-├── index.html        # Main HTML file (SEO optimized)
-├── styles.css        # Complete styling and responsiveness
-├── main.js           # JavaScript interactions and animations
+├── index.html        # Semantic, SEO-optimized main page with JSON-LD @graph
+├── styles.css        # Futuristic dark & light themes + responsive layout
+├── main.js           # i18n (EN/HI/MR), theme toggle, filters, Vanta & modal logic
+├── robots.txt        # Crawler rules
+├── sitemap.xml       # XML sitemap with hreflang alternates
 ├── photo6.png        # Profile image
 ├── resume.pdf        # Resume file
-├── favicon/          # Favicon and app icons
-└── LICENSE           # Personal Portfolio License
----
-
-## 🌍 Deployment
-
-This website is a **static personal portfolio** and can be deployed on any modern static hosting platform.
-
-### Supported Platforms
-- **Cloudflare Pages** (used for live deployment)
-- **GitHub Pages**
-- **Vercel**
-- **Netlify**
-- Any static web hosting service
-
-### Example: Deploy on Cloudflare Pages
-1. Push this repository to GitHub
-2. Open Cloudflare Dashboard → Pages
-3. Connect your GitHub repository
-4. Build command: *(leave empty)*
-5. Output directory: `/`
-6. Deploy
-
-No build tools, environment variables, or backend services are required.
+├── favicon/          # SVG, ICO, PNG favicons & webmanifest
+└── LICENSE           # Personal portfolio license
+```
 
 ---
 
-## 🛠️ Technologies Used
+## Deployment
 
-- **HTML5** – Semantic, SEO-friendly structure
-- **CSS3** – Modern styling, animations, responsive layout
-- **JavaScript (ES6)** – Interactivity and UI logic
-- **Three.js** – WebGL-based rendering
-- **Vanta.js** – Animated background effects
-- **Font Awesome** – Icons
-- **Google Fonts** – Typography
+Static site deployed directly on **Cloudflare Pages** (no build step required):
+- Build command: *(leave empty)*
+- Output directory: `/`
 
 ---
 
-## ⚡ Performance & Optimization
-
-- CSS variables for scalable theming
-- Asset preloading using `<link rel="preload">`
-- CDN preconnect for faster resource loading
-- Lightweight vanilla JavaScript
-- No heavy frameworks or build steps
-- Optimized for production and Lighthouse audits
-
----
-
-## 🔐 License & Usage
-
-This repository is **not open-source**.
-
-The contents are provided strictly for:
-- Viewing
-- Educational reference
-
-You may **NOT**:
-- Reuse this project as your own portfolio
-- Copy or redistribute the code or design
-- Use the content, images, name, or achievements without permission
-- Deploy this project publicly under your own identity
-
-See the `LICENSE` file for complete legal terms.
-
----
-
-## 👤 Author
+## Author
 
 **Mohit Raju Shirsath**
-Java Oracle Developer | Smart India Hackathon 2024 Winner | Computer Engineer
+Oracle JDE CNC at LTM (formerly LTIMindtree) | Founder of [Rupraj](https://rupraj.co.in) | SIH 2024 Winner
 
-- 🌐 Portfolio: https://mohitshirsath.pages.dev
-- 💼 LinkedIn: https://linkedin.com/in/mohitshirsath18
-- 🧑‍💻 GitHub: https://github.com/masterpiece-1802
-- 📧 Email: mrshirsath18@gmail.com
-
----
-
-## 📌 Disclaimer
-
-This website is intended solely for **personal branding and professional representation**.
-All personal information, achievements, images, and content belong to the author.
+- Portfolio: https://mohitshirsath.pages.dev
+- Studio: https://rupraj.co.in
+- LinkedIn: https://linkedin.com/in/mohitshirsath18
+- GitHub: https://github.com/masterpiece-1802
+- Email: mrshirsath18@gmail.com | ruprajtech@gmail.com
 
 ---
 
-© 2025 Mohit Raju Shirsath. All rights reserved.
-```
+&copy; 2026 Mohit Raju Shirsath. All rights reserved.

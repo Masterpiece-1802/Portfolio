@@ -1,54 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mohit Raju Shirsath | Portfolio</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
+    <title>Mohit Raju Shirsath | Oracle JDE CNC at LTM &amp; Founder of Rupraj</title>
+
+    <!-- Prevent theme flash on load (defaults to dark) -->
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem("portfolio-theme");
+          if (savedTheme === "light" || savedTheme === "dark") {
+            document.documentElement.setAttribute("data-theme", savedTheme);
+          }
+          var savedLang = localStorage.getItem("portfolio-lang");
+          if (savedLang === "hi" || savedLang === "mr" || savedLang === "en") {
+            document.documentElement.setAttribute("lang", savedLang);
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google Site Verification -->
+    <meta
+      name="google-site-verification"
+      content="ywUoDr6SOnxPyLihqKv-KORYCPygyR7jLb4Gxajncbw"
     />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.dots.min.js"></script>
-
-    // custom styles
-    <link href="styles.css" rel="stylesheet" />
-
-    <meta name="google-site-verification" content="ywUoDr6SOnxPyLihqKv-KORYCPygyR7jLb4Gxajncbw" />
-
     <meta
       name="google-site-verification"
       content="g2XTOOvRCDJL0Jt4sEBj1qDVdzWThazrgzcj3AIHj84"
     />
-    <!-- SEO Meta Tags -->
+
+    <!-- Primary SEO Meta Tags -->
     <meta
       name="description"
-      content="Mohit Raju Shirsath - Java Oracle Developer, SIH 2024 Winner, Computer Engineer from Nashik. Expertise in Java, Oracle, AWS, Full Stack Development."
+      content="Mohit Raju Shirsath — Oracle JDE CNC Administrator at LTM (formerly LTIMindtree), Founder of Rupraj Web Studio (Udyam MSME), Smart India Hackathon 2024 Winner, and Computer Engineer from Nashik, Maharashtra. Creator of WishSite, Prem Foundation website, and Happitude."
     />
     <meta
       name="keywords"
-      content="Java Developer, Oracle Developer, SIH Winner, Computer Engineer, Full Stack Developer, Nashik, LTIMindtree, AWS, GATE CS Qualified"
+      content="Mohit Raju Shirsath, Mohit Shirsath, Oracle JDE CNC, JD Edwards EnterpriseOne CNC, LTM, LTIMindtree, Rupraj, rupraj.co.in, WishSite, wishsite.in, Happitude, Prem Foundation Nashik, SIH 2024 Winner, Computer Engineer Nashik, Java Developer, Oracle Database, AWS, DevOps, GATE CS Qualified, Portfolio"
     />
     <meta name="author" content="Mohit Raju Shirsath" />
-    <meta name="robots" content="index, follow" />
-    <meta name="googlebot" content="index, follow" />
-    <link rel="canonical" href="https://mohitshirsath.pages.dev" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta
+      name="googlebot"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <link rel="canonical" href="https://mohitshirsath.pages.dev/" />
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://mohitshirsath.pages.dev" />
+    <!-- Multilingual Hreflang Alternates -->
+    <link rel="alternate" hreflang="en-IN" href="https://mohitshirsath.pages.dev/" />
+    <link rel="alternate" hreflang="hi-IN" href="https://mohitshirsath.pages.dev/" />
+    <link rel="alternate" hreflang="mr-IN" href="https://mohitshirsath.pages.dev/" />
+    <link rel="alternate" hreflang="x-default" href="https://mohitshirsath.pages.dev/" />
+
+    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://mohitshirsath.pages.dev/" />
     <meta
       property="og:title"
-      content="Mohit Raju Shirsath | Java Oracle Developer & SIH 2024 Winner"
+      content="Mohit Raju Shirsath | Oracle JDE CNC at LTM &amp; Founder of Rupraj"
     />
     <meta
       property="og:description"
-      content="Computer Engineering graduate with expertise in Java, Oracle, AWS. Winner of Smart India Hackathon 2024. Currently working at LTIMindtree."
+      content="Oracle JDE CNC Administrator at LTM (formerly LTIMindtree), Founder of Udyam-registered web studio Rupraj, Smart India Hackathon 2024 Winner, and creator of WishSite &amp; Happitude."
     />
     <meta
       property="og:image"
@@ -58,520 +79,58 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Mohit Raju Shirsath - Professional Portfolio"
+      content="Mohit Raju Shirsath - Oracle JDE CNC &amp; Web Studio Founder"
     />
     <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale:alternate" content="hi_IN" />
+    <meta property="og:locale:alternate" content="mr_IN" />
     <meta property="og:site_name" content="Mohit Shirsath Portfolio" />
+    <meta property="profile:first_name" content="Mohit" />
+    <meta property="profile:last_name" content="Shirsath" />
 
-    <!-- Twitter -->
+    <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@MohitShirsath2" />
     <meta name="twitter:creator" content="@MohitShirsath2" />
     <meta
       name="twitter:title"
-      content="Mohit Raju Shirsath | Java Oracle Developer Portfolio"
+      content="Mohit Raju Shirsath | Oracle JDE CNC at LTM &amp; Founder of Rupraj"
     />
     <meta
       name="twitter:description"
-      content="SIH 2024 Winner • Java Oracle Developer • Computer Engineer • State Level Swimmer"
+      content="Oracle JDE CNC at LTM • Founder of Rupraj (MSME) • Creator of WishSite • SIH 2024 Winner • State Level Swimmer"
     />
     <meta
       name="twitter:image"
       content="https://mohitshirsath.pages.dev/photo6.png"
     />
 
-    <!-- Schema.org JSON-LD Structured Data - Final Complete Version -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": "https://mohitshirsath.pages.dev/#website",
-        "url": "https://mohitshirsath.pages.dev",
-        "name": "Mohit Shirsath Portfolio",
-        "description": "Professional portfolio of Mohit Raju Shirsath - Java Oracle Developer & SIH 2024 Winner",
-        "publisher": {
-          "@type": "Person",
-          "@id": "https://mohitshirsath.pages.dev/#person"
-        },
-        "inLanguage": "en-IN",
-        "mainEntity": {
-          "@type": "Person",
-          "@id": "https://mohitshirsath.pages.dev/#person"
-        }
-      }
-    </script>
+    <!-- Theme Color for Mobile Browsers -->
+    <meta name="theme-color" content="#0a0a0f" id="themeColorMeta" />
+    <meta name="msapplication-TileColor" content="#00d9ff" />
+    <meta name="format-detection" content="telephone=no" />
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "@id": "https://mohitshirsath.pages.dev/#person",
-        "name": "Mohit Raju Shirsath",
-        "givenName": "Mohit",
-        "familyName": "Shirsath",
-        "additionalName": "Raju",
-        "alternateName": "Mohit Shirsath",
-        "url": "https://mohitshirsath.pages.dev",
-        "image": "https://mohitshirsath.pages.dev/photo6.png",
-        "jobTitle": "Java Oracle Developer",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "LTIMindtree",
-          "url": "https://www.ltimindtree.com"
-        },
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Amrutvahini College of Engineering",
-          "url": "https://avcoe.org"
-        },
-        "homeLocation": {
-          "@type": "Place",
-          "name": "Nashik, Maharashtra, India",
-          "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "20.0059",
-            "longitude": "73.7911"
-          }
-        },
-        "description": "Computer Engineering graduate with expertise in Java, Oracle, AWS. Winner of Smart India Hackathon 2024. Currently working as Java Oracle Developer at LTIMindtree.",
-        "knowsAbout": [
-          "Java Programming",
-          "Oracle Database",
-          "Amazon Web Services (AWS)",
-          "Full Stack Development",
-          "DevOps",
-          "Software Engineering",
-          "Web Development",
-          "Database Management"
-        ],
-        "sameAs": [
-          "https://linkedin.com/in/mohitshirsath18",
-          "https://github.com/masterpiece-1802",
-          "https://instagram.com/masterpiece_1802",
-          "https://twitter.com/MohitShirsath2"
-        ],
-        "email": "mailto:mrshirsath18@gmail.com",
-        "telephone": "+91-7798072763",
-        "gender": "Male",
-        "birthDate": "2003-02-18",
-        "nationality": {
-          "@type": "Country",
-          "name": "India"
-        },
-        "hasCredential": [
-          {
-            "@type": "EducationalOccupationalCredential",
-            "name": "Bachelor of Engineering in Computer Engineering",
-            "credentialCategory": "degree",
-            "educationalLevel": "Bachelor's Degree",
-            "recognizedBy": {
-              "@type": "CollegeOrUniversity",
-              "name": "Amrutvahini College of Engineering"
-            }
-          }
-        ],
-        "hasOccupation": {
-          "@type": "Occupation",
-          "name": "Software Developer",
-          "occupationLocation": {
-            "@type": "Country",
-            "name": "India"
-          }
-        },
-        "award": [
-          "Smart India Hackathon 2024 Winner",
-          "Smart India Hackathon 2022 Grand Finalist",
-          "GATE CS Qualified",
-          "State Level Swimmer"
-        ]
-      }
-    </script>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ProfilePage",
-        "@id": "https://mohitshirsath.pages.dev/#profilepage",
-        "url": "https://mohitshirsath.pages.dev",
-        "name": "Mohit Shirsath Portfolio",
-        "description": "Professional portfolio showcasing skills, projects, and achievements of Mohit Raju Shirsath",
-        "isPartOf": {
-          "@id": "https://mohitshirsath.pages.dev/#website"
-        },
-        "mainEntity": {
-          "@id": "https://mohitshirsath.pages.dev/#person"
-        },
-        "dateCreated": "2025-01-01T00:00:00+05:30",
-        "dateModified": "2025-12-28T00:00:00+05:30",
-        "inLanguage": "en-IN"
-      }
-    </script>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "itemListOrder": "http://schema.org/ItemListOrderAscending",
-        "name": "Mohit Shirsath's Projects Portfolio",
-        "description": "Collection of software projects developed by Mohit Raju Shirsath",
-        "url": "https://mohitshirsath.pages.dev/#projects",
-        "numberOfItems": 3,
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "Prem Foundation Nashik",
-              "description": "Official website for Prem Foundation Nashik, an NGO dedicated to social causes. Developed with modern web technologies focusing on performance and user experience.",
-              "applicationCategory": "WebApplication",
-              "operatingSystem": "Any",
-              "url": "https://premfoundation.co.in",
-              "author": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "keywords": "NGO, Social Causes, Website, HTML, CSS, JavaScript, PHP, MySQL",
-              "datePublished": "2024-06-15",
-              "offers": {
-                "@type": "Offer",
-                "availability": "https://schema.org/OnlineOnly",
-                "price": "0",
-                "priceCurrency": "INR"
-              },
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.8",
-                "reviewCount": "12"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "VerseCraft",
-              "description": "A creative platform for music composition and collaboration. Allows users to create, share, and collaborate on musical projects with an intuitive interface.",
-              "applicationCategory": "WebApplication",
-              "operatingSystem": "Any",
-              "url": "https://versecraft.vercel.app",
-              "author": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "keywords": "Music, Collaboration, Creative Platform, React, Node.js, MongoDB",
-              "datePublished": "2024-09-01",
-              "offers": {
-                "@type": "Offer",
-                "availability": "https://schema.org/OnlineOnly",
-                "price": "0",
-                "priceCurrency": "INR"
-              },
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.5",
-                "reviewCount": "8"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@type": "SoftwareApplication",
-              "name": "Library Manager",
-              "description": "A comprehensive library management system with book tracking, member management, and transaction handling. Features include automated reminders and reporting.",
-              "applicationCategory": "DesktopApplication",
-              "operatingSystem": "Windows",
-              "url": "https://mohitshirsath.pages.dev/#projects",
-              "author": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "keywords": "Library Management, Java, MySQL, Database, Desktop Application",
-              "datePublished": "2024-03-10",
-              "offers": {
-                "@type": "Offer",
-                "availability": "https://schema.org/OnlineOnly",
-                "price": "0",
-                "priceCurrency": "INR"
-              },
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": "4.7",
-                "reviewCount": "5"
-              }
-            }
-          }
-        ]
-      }
-    </script>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "itemListOrder": "http://schema.org/ItemListOrderAscending",
-        "name": "Mohit Shirsath's Achievements & Awards",
-        "description": "Academic, professional achievements and awards of Mohit Raju Shirsath",
-        "url": "https://mohitshirsath.pages.dev/#achievements",
-        "numberOfItems": 4,
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "Event",
-              "name": "Smart India Hackathon 2024",
-              "description": "National level winner of Smart India Hackathon 2024 organized by Ministry of Education, Government of India. Achieved Winner - National Level position at Walchand Institute of Technology, Solapur.",
-              "startDate": "2024-07-01",
-              "endDate": "2024-08-01",
-              "eventStatus": "EventScheduled",
-              "eventAttendanceMode": "MixedEventAttendanceMode",
-              "location": {
-                "@type": "Place",
-                "name": "Kolhapur Institute of Technology, Kolhapur",
-                "address": {
-                  "@type": "PostalAddress",
-                  "addressLocality": "Kolhapur",
-                  "addressRegion": "Maharashtra",
-                  "addressCountry": "India"
-                }
-              },
-              "organizer": {
-                "@type": "GovernmentOrganization",
-                "name": "Ministry of Education, Government of India",
-                "url": "https://sih.gov.in"
-              },
-              "performer": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "image": "https://mohitshirsath.pages.dev/photo6.png",
-              "offers": {
-                "@type": "Offer",
-                "availability": "https://schema.org/LimitedAvailability",
-                "price": "0",
-                "priceCurrency": "INR",
-                "description": "National Level Competition"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "Event",
-              "name": "Smart India Hackathon 2022",
-              "description": "Selected as a grand finalist among top teams nationwide in Smart India Hackathon 2022. Achieved Grand Finalist position at JSS Academy of Technical Education, Noida.",
-              "startDate": "2022-07-01",
-              "endDate": "2022-08-01",
-              "eventStatus": "EventScheduled",
-              "eventAttendanceMode": "MixedEventAttendanceMode",
-              "location": {
-                "@type": "Place",
-                "name": "JSS University, Mysore",
-                "address": {
-                  "@type": "PostalAddress",
-                  "addressLocality": "Mysore",
-                  "addressRegion": "Karnataka",
-                  "addressCountry": "India"
-                }
-              },
-              "organizer": {
-                "@type": "GovernmentOrganization",
-                "name": "Ministry of Education, Government of India",
-                "url": "https://sih.gov.in"
-              },
-              "performer": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "image": "https://mohitshirsath.pages.dev/photo6.png",
-              "offers": {
-                "@type": "Offer",
-                "availability": "https://schema.org/LimitedAvailability",
-                "price": "0",
-                "priceCurrency": "INR",
-                "description": "National Level Competition"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@type": "CreativeWork",
-              "name": "GATE CS Qualified",
-              "description": "Qualified Graduate Aptitude Test in Engineering (GATE) in Computer Science, demonstrating strong fundamentals in computer science and engineering.",
-              "datePublished": "2024-02-01",
-              "author": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "publisher": {
-                "@type": "Organization",
-                "name": "Indian Institute of Science (IISc) and Indian Institutes of Technology (IITs)"
-              },
-              "about": {
-                "@type": "Thing",
-                "name": "Graduate Aptitude Test in Engineering"
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "item": {
-              "@type": "SportsEvent",
-              "name": "State Level Swimming Competitions",
-              "description": "Completed 2km and 5km long-distance sea swimming competitions at state level, demonstrating discipline and endurance.",
-              "startDate": "2023-12-01",
-              "endDate": "2023-12-15",
-              "eventStatus": "EventScheduled",
-              "location": {
-                "@type": "Place",
-                "name": "Maharashtra State Swimming Association",
-                "address": {
-                  "@type": "PostalAddress",
-                  "addressLocality": "Mumbai",
-                  "addressRegion": "Maharashtra",
-                  "addressCountry": "India"
-                }
-              },
-              "organizer": {
-                "@type": "SportsOrganization",
-                "name": "Maharashtra State Swimming Association"
-              },
-              "performer": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "competitor": {
-                "@id": "https://mohitshirsath.pages.dev/#person"
-              },
-              "sport": "Swimming",
-              "image": "https://mohitshirsath.pages.dev/photo6.png",
-              "offers": {
-                "@type": "Offer",
-                "availability": "https://schema.org/LimitedAvailability",
-                "price": "0",
-                "priceCurrency": "INR",
-                "description": "State Level Swimming Competition"
-              }
-            }
-          }
-        ]
-      }
-    </script>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "Mohit Shirsath's Technical Skills",
-        "description": "Technical skills and expertise of Mohit Raju Shirsath",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "Thing",
-              "name": "Java Programming",
-              "description": "Backend development using Java programming language",
-              "additionalType": "Programming Language"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "Thing",
-              "name": "Oracle Database",
-              "description": "Database management and development with Oracle",
-              "additionalType": "Database Technology"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@type": "Thing",
-              "name": "AWS (Amazon Web Services)",
-              "description": "Cloud computing services and infrastructure",
-              "additionalType": "Cloud Platform"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "item": {
-              "@type": "Thing",
-              "name": "DevOps",
-              "description": "Development operations, CI/CD, and automation",
-              "additionalType": "Software Development Practice"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "item": {
-              "@type": "Thing",
-              "name": "Full Stack Development",
-              "description": "Frontend and backend web development",
-              "additionalType": "Software Development"
-            }
-          }
-        ]
-      }
-    </script>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "Mohit Shirsath's Language Skills",
-        "description": "Language proficiency of Mohit Raju Shirsath",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "item": {
-              "@type": "Language",
-              "name": "English",
-              "alternateName": ["en", "eng"],
-              "description": "Professional Proficiency"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "item": {
-              "@type": "Language",
-              "name": "Hindi",
-              "alternateName": ["hi", "hin"],
-              "description": "Native Speaker"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "item": {
-              "@type": "Language",
-              "name": "Marathi",
-              "alternateName": ["mr", "mar"],
-              "description": "Native Speaker"
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "item": {
-              "@type": "Language",
-              "name": "Braille",
-              "alternateName": ["bra"],
-              "description": "Basic Knowledge"
-            }
-          }
-        ]
-      }
-    </script>
+    <!-- Language & Region SEO -->
+    <meta http-equiv="Content-Language" content="en, hi, mr" />
+    <meta name="language" content="English, Hindi, Marathi" />
+    <meta name="geo.region" content="IN-MH" />
+    <meta name="geo.placename" content="Nashik" />
+    <meta name="geo.position" content="20.0059;73.7911" />
+    <meta name="ICBM" content="20.0059, 73.7911" />
+    <meta
+      name="classification"
+      content="Portfolio, Enterprise IT, Oracle JDE CNC, Web Development Studio"
+    />
+    <meta
+      name="subject"
+      content="Oracle JDE CNC Administration, Software Engineering, Web Development"
+    />
+    <meta name="rating" content="General" />
+    <meta name="distribution" content="Global" />
+    <meta name="coverage" content="Worldwide" />
 
     <!-- Favicon & App Icons -->
+    <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
     <link rel="icon" type="image/x-icon" href="favicon/favicon.ico" />
     <link
       rel="icon"
@@ -592,781 +151,1627 @@
     />
     <link rel="manifest" href="favicon/site.webmanifest" />
 
-    <!-- Theme Color for Mobile Browsers -->
-    <meta name="theme-color" content="#0a0a0f" />
-    <meta name="msapplication-TileColor" content="#00d9ff" />
-
-    <!-- Viewport & Mobile Optimization -->
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes"
-    />
-    <meta name="format-detection" content="telephone=no" />
-
-    <!-- Language and Region -->
-    <meta http-equiv="Content-Language" content="en" />
-    <meta name="language" content="English" />
-    <meta name="geo.region" content="IN-MH" />
-    <meta name="geo.placename" content="Nashik" />
-    <meta name="geo.position" content="20.0059;73.7911" />
-    <meta name="ICBM" content="20.0059, 73.7911" />
-
-    <!-- Additional SEO -->
-    <meta name="classification" content="Portfolio, Technology, Developer" />
-    <meta name="subject" content="Computer Engineering, Software Development" />
-    <meta name="rating" content="General" />
-    <meta name="revisit-after" content="7 days" />
-    <meta name="distribution" content="Global" />
-    <meta name="coverage" content="Worldwide" />
-    <meta name="target" content="all" />
-    <meta name="audience" content="all" />
-
     <!-- Preconnect for External Resources -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+
+    <!-- Fonts (includes Noto Sans Devanagari for Hindi & Marathi) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
 
     <!-- Preload Critical Assets -->
     <link rel="preload" href="styles.css" as="style" />
     <link rel="preload" href="main.js" as="script" />
     <link rel="preload" href="photo6.png" as="image" />
+
+    <!-- Custom Styles -->
+    <link href="styles.css" rel="stylesheet" />
+
+    <!-- Three.js & Vanta.js -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"
+      defer
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.dots.min.js"
+      defer
+    ></script>
+
+    <!-- Structured Data: Schema.org JSON-LD @graph for Rich Results -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://mohitshirsath.pages.dev/#website",
+            "url": "https://mohitshirsath.pages.dev/",
+            "name": "Mohit Shirsath Portfolio",
+            "alternateName": "Mohit Raju Shirsath",
+            "description": "Portfolio of Mohit Raju Shirsath — Oracle JDE CNC Administrator at LTM (formerly LTIMindtree), Founder of Rupraj Web Studio, and Smart India Hackathon 2024 Winner.",
+            "inLanguage": ["en-IN", "hi-IN", "mr-IN"],
+            "publisher": {
+              "@id": "https://mohitshirsath.pages.dev/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://mohitshirsath.pages.dev/#profilepage",
+            "url": "https://mohitshirsath.pages.dev/",
+            "name": "Mohit Raju Shirsath | Portfolio",
+            "description": "Professional portfolio showcasing Oracle JDE CNC experience at LTM, web studio Rupraj, software projects, skills, and national achievements of Mohit Raju Shirsath.",
+            "isPartOf": {
+              "@id": "https://mohitshirsath.pages.dev/#website"
+            },
+            "mainEntity": {
+              "@id": "https://mohitshirsath.pages.dev/#person"
+            },
+            "dateCreated": "2025-01-01T00:00:00+05:30",
+            "dateModified": "2026-12-25T00:53:43+05:30",
+            "inLanguage": "en-IN"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://mohitshirsath.pages.dev/#person",
+            "name": "Mohit Raju Shirsath",
+            "givenName": "Mohit",
+            "additionalName": "Raju",
+            "familyName": "Shirsath",
+            "alternateName": "Mohit Shirsath",
+            "url": "https://mohitshirsath.pages.dev/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://mohitshirsath.pages.dev/photo6.png",
+              "caption": "Mohit Raju Shirsath"
+            },
+            "jobTitle": "Oracle JDE CNC Administrator",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "LTM",
+              "alternateName": "LTIMindtree",
+              "url": "https://www.ltimindtree.com"
+            },
+            "founder": {
+              "@id": "https://rupraj.co.in/#organization"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Amrutvahini College of Engineering",
+              "url": "https://avcoe.org"
+            },
+            "homeLocation": {
+              "@type": "Place",
+              "name": "Nashik, Maharashtra, India",
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": 20.0059,
+                "longitude": 73.7911
+              }
+            },
+            "description": "Computer Engineering graduate from Nashik working in Oracle JDE CNC at LTM (formerly LTIMindtree). Founder of Rupraj (Udyam-registered web studio), creator of WishSite, Smart India Hackathon 2024 Winner, GATE CS Qualified, and state-level sea swimmer.",
+            "knowsAbout": [
+              "Oracle JD Edwards EnterpriseOne",
+              "Oracle JDE CNC Administration",
+              "Oracle Database",
+              "Java Programming",
+              "Amazon Web Services (AWS)",
+              "DevOps",
+              "Full Stack Web Development",
+              "Web Design & Performance Optimization",
+              "Software Engineering"
+            ],
+            "knowsLanguage": [
+              { "@type": "Language", "name": "English", "alternateName": "en" },
+              { "@type": "Language", "name": "Hindi", "alternateName": "hi" },
+              { "@type": "Language", "name": "Marathi", "alternateName": "mr" },
+              { "@type": "Language", "name": "Braille", "alternateName": "bra" }
+            ],
+            "sameAs": [
+              "https://rupraj.co.in",
+              "https://linkedin.com/in/mohitshirsath18",
+              "https://github.com/masterpiece-1802",
+              "https://instagram.com/masterpiece_1802",
+              "https://twitter.com/MohitShirsath2"
+            ],
+            "email": "mailto:mrshirsath18@gmail.com",
+            "telephone": "+91-7798072763",
+            "nationality": {
+              "@type": "Country",
+              "name": "India"
+            },
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "Bachelor of Engineering in Computer Engineering",
+                "credentialCategory": "degree",
+                "educationalLevel": "Bachelor's Degree",
+                "recognizedBy": {
+                  "@type": "CollegeOrUniversity",
+                  "name": "Amrutvahini College of Engineering"
+                }
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "name": "GATE Computer Science Qualified",
+                "credentialCategory": "certification",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "IISc & IITs"
+                }
+              }
+            ],
+            "award": [
+              "Smart India Hackathon 2024 Winner",
+              "Smart India Hackathon 2022 Grand Finalist",
+              "GATE CS Qualified",
+              "State Level Open Water Swimmer (2km & 5km)"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://rupraj.co.in/#organization",
+            "name": "Rupraj",
+            "alternateName": "Rupraj Independent Web Studio",
+            "url": "https://rupraj.co.in",
+            "email": "ruprajtech@gmail.com",
+            "founder": {
+              "@id": "https://mohitshirsath.pages.dev/#person"
+            },
+            "foundingDate": "2026-12-12",
+            "description": "Udyam-registered MSME independent web studio building custom websites for foundations, celebrations, and businesses worldwide.",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "Udyam Registration Number (MSME India)",
+              "value": "UDYAM-MH-23-0456834"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Nashik",
+              "addressRegion": "Maharashtra",
+              "postalCode": "422003",
+              "addressCountry": "IN"
+            }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://mohitshirsath.pages.dev/#projects-list",
+            "name": "Mohit Shirsath's Projects Portfolio",
+            "description": "Live websites, platforms, and digital products built by Mohit Raju Shirsath.",
+            "url": "https://mohitshirsath.pages.dev/#projects",
+            "numberOfItems": 5,
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Rupraj — Independent Web Studio",
+                  "url": "https://rupraj.co.in",
+                  "description": "Udyam-registered MSME independent web studio (UDYAM-MH-23-0456834) building custom websites for foundations, celebrations, and businesses worldwide.",
+                  "creator": { "@id": "https://mohitshirsath.pages.dev/#person" },
+                  "publisher": { "@id": "https://rupraj.co.in/#organization" },
+                  "inLanguage": ["en-IN", "mr-IN", "hi-IN"]
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "WishSite",
+                  "url": "https://wishsite.in",
+                  "applicationCategory": "LifestyleApplication",
+                  "operatingSystem": "Any",
+                  "description": "Interactive celebration platform where users create personal wish-sites with mic-reactive candle blowing, popping balloons, photo reveals, and shareable permanent links starting from ₹49.",
+                  "author": { "@id": "https://mohitshirsath.pages.dev/#person" },
+                  "offers": {
+                    "@type": "Offer",
+                    "price": "49",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/OnlineOnly"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "WebSite",
+                  "name": "Prem Foundation Nashik",
+                  "url": "https://premfoundation.co.in",
+                  "description": "Official website for Prem Foundation Nashik, an NGO empowering communities since 2012 through rural education, women's livelihood, and elderly care.",
+                  "creator": { "@id": "https://mohitshirsath.pages.dev/#person" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "Happitude",
+                  "url": "https://happitude.pages.dev",
+                  "applicationCategory": "HealthApplication",
+                  "operatingSystem": "Any",
+                  "description": "Happiness and mental wellness web app featuring an interactive happiness quiz, mood-boosting insights, activities, inspiring quotes, and wellness tips built by Team Captivators.",
+                  "author": { "@id": "https://mohitshirsath.pages.dev/#person" },
+                  "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "INR",
+                    "availability": "https://schema.org/OnlineOnly"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "VerseCraft",
+                  "url": "https://versecraft.vercel.app",
+                  "applicationCategory": "MultimediaApplication",
+                  "operatingSystem": "Any",
+                  "description": "Creative platform for music composition and collaboration allowing users to create, share, and collaborate on musical projects.",
+                  "author": { "@id": "https://mohitshirsath.pages.dev/#person" }
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://mohitshirsath.pages.dev/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://mohitshirsath.pages.dev/#home"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About",
+                "item": "https://mohitshirsath.pages.dev/#about"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Skills",
+                "item": "https://mohitshirsath.pages.dev/#skills"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Achievements",
+                "item": "https://mohitshirsath.pages.dev/#achievements"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "Projects",
+                "item": "https://mohitshirsath.pages.dev/#projects"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "Contact",
+                "item": "https://mohitshirsath.pages.dev/#contact"
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://mohitshirsath.pages.dev/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Who is Mohit Raju Shirsath?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Mohit Raju Shirsath is a Computer Engineering graduate from Nashik, Maharashtra, working in Oracle JDE CNC at LTM (formerly LTIMindtree), founder of the Udyam-registered web studio Rupraj, Smart India Hackathon 2024 Winner, and a state-level open-water swimmer."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is Mohit Shirsath's role at LTM?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "At LTM (formerly LTIMindtree), Mohit works in Oracle JDE CNC (JD Edwards EnterpriseOne Configurable Network Computing), supporting enterprise ERP infrastructure, administration, and system reliability."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is Rupraj (rupraj.co.in)?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Rupraj is Mohit's independent web studio registered as an MSME Micro Enterprise under Udyam (UDYAM-MH-23-0456834). It builds custom, high-performance websites for NGOs, foundations, celebrations, and businesses worldwide."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What projects has Mohit Shirsath built?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Featured projects include Rupraj (rupraj.co.in), WishSite (wishsite.in — interactive celebration wish-sites), Prem Foundation Nashik (premfoundation.co.in), Happitude (happitude.pages.dev — happiness quiz & wellness app), and VerseCraft (versecraft.vercel.app)."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
 
   <body>
+    <a href="#main-content" class="skip-link" data-i18n="skip_to_content"
+      >Skip to main content</a
+    >
+
     <!-- Loading Screen -->
-    <div class="loading" id="loading">
+    <div class="loading" id="loading" aria-hidden="true">
       <div class="loader"></div>
     </div>
 
     <!-- Certificate Modal -->
-    <div class="certificate-modal" id="certificateModal">
+    <div
+      class="certificate-modal"
+      id="certificateModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="certificateTitle"
+    >
       <div class="certificate-modal-content">
-        <button class="certificate-modal-close" id="closeModal">
+        <button
+          class="certificate-modal-close"
+          id="closeModal"
+          aria-label="Close certificate preview"
+        >
           <i class="fas fa-times"></i>
         </button>
         <h3 id="certificateTitle">Certificate</h3>
-        <div id="certificateImageContainer">
-          <!-- Certificate image will be inserted here -->
-        </div>
-        <div class="certificate-details" id="certificateDetails">
-          <!-- Certificate details will be inserted here -->
-        </div>
+        <div id="certificateImageContainer"></div>
+        <div class="certificate-details" id="certificateDetails"></div>
       </div>
     </div>
 
     <!-- Header & Navigation -->
     <header id="header">
       <div class="container nav-container">
-        <a href="#home" class="logo">
-          <div class="logo-icon"></div>
+        <a
+          href="#home"
+          class="logo"
+          aria-label="Mohit Raju Shirsath - Home"
+        >
+          <span class="logo-mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 64 64"
+              width="42"
+              height="42"
+              xmlns="http://www.w3.org/2000/svg"
+              class="logo-svg"
+            >
+              <defs>
+                <linearGradient
+                  id="navCyberGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="var(--primary)" />
+                  <stop offset="55%" stop-color="#4895ef" />
+                  <stop offset="100%" stop-color="var(--secondary)" />
+                </linearGradient>
+              </defs>
+              <rect
+                x="2"
+                y="2"
+                width="60"
+                height="60"
+                rx="14"
+                class="logo-bg"
+                stroke="url(#navCyberGrad)"
+                stroke-width="2.5"
+              />
+              <polygon
+                points="32,8 52,19.5 52,44.5 32,56 12,44.5 12,19.5"
+                fill="none"
+                stroke="url(#navCyberGrad)"
+                stroke-width="2.4"
+                stroke-linejoin="round"
+                class="logo-hex"
+              />
+              <polyline
+                points="26,24 18,32 26,40"
+                fill="none"
+                stroke="var(--primary)"
+                stroke-width="3.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <polyline
+                points="38,24 46,32 38,40"
+                fill="none"
+                stroke="var(--secondary)"
+                stroke-width="3.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <line
+                x1="35"
+                y1="21"
+                x2="29"
+                y2="43"
+                stroke="url(#navCyberGrad)"
+                stroke-width="3.2"
+                stroke-linecap="round"
+              />
+              <circle cx="32" cy="14" r="2.2" fill="var(--primary)" />
+              <circle cx="32" cy="50" r="2.2" fill="var(--secondary)" />
+            </svg>
+          </span>
         </a>
-        <button class="mobile-menu-btn" id="mobileMenuBtn">
-          <i class="fas fa-bars"></i>
-        </button>
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#achievements">Achievements</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+
+        <nav aria-label="Primary navigation">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+            <li>
+              <a href="#achievements" data-i18n="nav_achievements"
+                >Achievements</a
+              >
+            </li>
+            <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="nav-controls">
+          <!-- Language Switcher Dropdown -->
+          <div class="lang-switcher" id="langSwitcher">
+            <button
+              type="button"
+              class="control-btn lang-btn"
+              id="langToggleBtn"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-label="Switch language"
+              title="Switch language"
+            >
+              <i class="fas fa-globe" aria-hidden="true"></i>
+              <span id="currentLangLabel">EN</span>
+              <i class="fas fa-chevron-down lang-chevron" aria-hidden="true"></i>
+            </button>
+            <div
+              class="lang-menu"
+              id="langMenu"
+              role="menu"
+              aria-label="Language options"
+            >
+              <button
+                type="button"
+                class="lang-option active"
+                data-lang="en"
+                role="menuitem"
+              >
+                <span>English</span>
+                <span class="lang-code">EN</span>
+              </button>
+              <button
+                type="button"
+                class="lang-option"
+                data-lang="hi"
+                role="menuitem"
+              >
+                <span>हिन्दी</span>
+                <span class="lang-code">HI</span>
+              </button>
+              <button
+                type="button"
+                class="lang-option"
+                data-lang="mr"
+                role="menuitem"
+              >
+                <span>मराठी</span>
+                <span class="lang-code">MR</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Theme Switcher Button -->
+          <button
+            type="button"
+            class="control-btn theme-btn"
+            id="themeToggleBtn"
+            aria-label="Switch to light theme"
+            title="Switch to light theme"
+          >
+            <i class="fas fa-sun" id="themeIcon" aria-hidden="true"></i>
+          </button>
+
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks"
+          >
+            <i class="fas fa-bars" aria-hidden="true"></i>
+          </button>
+        </div>
       </div>
     </header>
 
-    <!-- Hero Section with Photo -->
-    <section class="hero" id="home">
-      <div id="vanta-bg"></div>
-      <div class="container">
-        <div class="hero-content">
-          <div class="hero-text">
-            <h1>Hi, I'm <span class="highlight">Mohit Raju Shirsath</span></h1>
-            <div class="typed-text" id="typed-text"></div>
-            <p>
-              A passionate Computer Engineering graduate from Nashik,
-              Maharashtra with expertise in Java, Oracle, AWS, and full-stack
-              development. Currently working as a Java Oracle Developer at
-              LTIMindtree.
-            </p>
-            <div class="btn-container">
-              <a href="#contact" class="btn">
-                <i class="fas fa-paper-plane"></i> Get In Touch
-              </a>
-              <a
-                href="resume.pdf"
-                download
-                class="btn btn-secondary"
-                id="downloadResumeHero"
-              >
-                <i class="fas fa-download"></i> Download Resume
-              </a>
-              <a href="#projects" class="btn btn-secondary">
-                <i class="fas fa-code"></i> View Projects
-              </a>
-            </div>
-          </div>
-
-          <div class="hero-photo">
-            <div class="photo-container">
-              <div class="photo-frame">
-                <!-- Your photo with background removed -->
-                <img
-                  src="photo6.png"
-                  alt="Mohit Raju Shirsath"
-                  id="profilePhoto"
-                />
+    <main id="main-content">
+      <!-- Hero Section with Photo -->
+      <section class="hero" id="home">
+        <div id="vanta-bg" aria-hidden="true"></div>
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <div class="hero-badge" data-i18n="hero_badge">
+                <i class="fas fa-terminal"></i> Oracle JDE CNC at LTM &bull;
+                Rupraj Founder
               </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-      <div class="particles-bg" id="particles-about"></div>
-      <div class="container">
-        <div class="section-header">
-          <h2>About Me</h2>
-          <p>
-            Computer Engineering graduate with a passion for technology,
-            innovation, and pushing boundaries both in code and in life.
-          </p>
-        </div>
-        <div class="about-content">
-          <div class="about-text">
-            <h3>From Nashik to the World of Technology</h3>
-            <p>
-              I'm a dedicated Computer Engineer from Amrutvahini College of
-              Engineering. Currently contributing to enterprise solutions at
-              LTIMindtree as a Java Oracle Developer.
-            </p>
-            <p>
-              My journey is not just about code - it's about discipline,
-              resilience, and pushing limits. As a state-level swimmer who has
-              completed 2km and 5km sea swims, I bring the same determination to
-              my technical work.
-            </p>
-            <p>
-              I believe in creating technology that makes a difference, whether
-              it's through winning national hackathons or building solutions for
-              real-world problems.
-            </p>
-
-            <div class="stats-container">
-              <div class="stat-box">
-                <div class="stat-number">8.0</div>
-                <div class="stat-label">College CGPA</div>
-              </div>
-              <div class="stat-box">
-                <div class="stat-number">20+</div>
-                <div class="stat-label">Competition Wins</div>
-              </div>
-              <div class="stat-box">
-                <div class="stat-number">5km</div>
-                <div class="stat-label">Sea Swim</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="about-text">
-            <h3>Education & Experience</h3>
-            <div class="education-timeline">
-              <div class="timeline-item">
-                <h4>Amrutvahini College of Engineering</h4>
-                <span class="timeline-period"
-                  >2021 - 2025 | Computer Engineering</span
+              <h1>
+                <span data-i18n="hero_greeting">Hi, I'm</span>
+                <span class="highlight" data-i18n="hero_name"
+                  >Mohit Raju Shirsath</span
                 >
-                <p>CGPA: <span class="percentage">8.0</span></p>
+              </h1>
+              <div class="typed-text" id="typed-text" aria-live="polite"></div>
+              <p data-i18n="hero_bio">
+                A passionate Computer Engineering graduate from Nashik,
+                Maharashtra working in Oracle JDE CNC at LTM (formerly
+                LTIMindtree). Founder of Rupraj, a Udyam-registered independent
+                web studio crafting high-performance digital experiences.
+              </p>
+              <div class="btn-container">
+                <a href="#contact" class="btn">
+                  <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                  <span data-i18n="hero_cta_contact">Get In Touch</span>
+                </a>
+                <a
+                  href="resume.pdf"
+                  download
+                  class="btn btn-secondary"
+                  id="downloadResumeHero"
+                >
+                  <i class="fas fa-download" aria-hidden="true"></i>
+                  <span data-i18n="hero_cta_resume">Download Resume</span>
+                </a>
+                <a href="#projects" class="btn btn-secondary">
+                  <i class="fas fa-code" aria-hidden="true"></i>
+                  <span data-i18n="hero_cta_projects">View Projects</span>
+                </a>
               </div>
-              <div class="timeline-item">
-                <h4>Shree A P Patel HighSchool</h4>
-                <span class="timeline-period">2019 - 2021 | High School</span>
-                <p>
-                  Percentage: <span class="percentage">88.83%</span> | Rank:
-                  <span class="percentage">1</span>
+            </div>
+
+            <div class="hero-photo">
+              <div class="photo-container">
+                <div class="photo-frame">
+                  <img
+                    src="photo6.png"
+                    alt="Mohit Raju Shirsath - Oracle JDE CNC at LTM and Founder of Rupraj"
+                    id="profilePhoto"
+                    width="320"
+                    height="320"
+                    fetchpriority="high"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about">
+        <div class="particles-bg" id="particles-about" aria-hidden="true"></div>
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="about_title">About Me</h2>
+            <p data-i18n="about_subtitle">
+              Computer Engineering graduate with a passion for enterprise
+              technology, custom web craft, and pushing boundaries both in code
+              and in life.
+            </p>
+          </div>
+          <div class="about-content">
+            <div class="about-text">
+              <h3 data-i18n="about_heading">
+                From Nashik to the World of Technology
+              </h3>
+              <p data-i18n="about_p1">
+                I'm a dedicated Computer Engineer from Amrutvahini College of
+                Engineering. Currently working in Oracle JDE CNC (JD Edwards
+                EnterpriseOne) at LTM (formerly LTIMindtree), supporting
+                mission-critical enterprise systems and reliability.
+              </p>
+              <p data-i18n="about_p2">
+                Alongside enterprise IT, I founded Rupraj (rupraj.co.in) — a
+                Udyam-registered MSME independent web studio building thoughtful,
+                fast, custom websites for foundations, celebrations, and
+                businesses worldwide.
+              </p>
+              <p data-i18n="about_p3">
+                My journey is built on discipline, resilience, and curiosity. As
+                a state-level swimmer who has completed 2km and 5km sea swims, I
+                bring the same determination to every engineering challenge.
+              </p>
+
+              <div class="stats-container">
+                <div class="stat-box">
+                  <div class="stat-number">8.0</div>
+                  <div class="stat-label" data-i18n="stat_cgpa">
+                    College CGPA
+                  </div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-number">20+</div>
+                  <div class="stat-label" data-i18n="stat_wins">
+                    Competition Wins
+                  </div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-number">5km</div>
+                  <div class="stat-label" data-i18n="stat_swim">Sea Swim</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-text">
+              <h3 data-i18n="exp_heading">Professional Journey</h3>
+              <div class="education-timeline">
+                <div class="timeline-item">
+                  <h4 data-i18n="exp_ltm_title">
+                    LTM <span class="org-note">(formerly LTIMindtree)</span>
+                  </h4>
+                  <span class="timeline-period" data-i18n="exp_ltm_period"
+                    >Nov 2025 - Present | Oracle JDE CNC</span
+                  >
+                  <p data-i18n="exp_ltm_desc">
+                    Working in Oracle JD Edwards EnterpriseOne CNC
+                    administration, managing enterprise environments, package
+                    deployments, system health, and Oracle-backed solutions.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <h4 data-i18n="exp_rupraj_title">
+                    Rupraj <span class="org-note">(MSME Registered)</span>
+                  </h4>
+                  <span class="timeline-period" data-i18n="exp_rupraj_period"
+                    >2026 - Present | Founder &amp; Lead Developer</span
+                  >
+                  <p data-i18n="exp_rupraj_desc">
+                    Independent web studio (UDYAM-MH-23-0456834) crafting custom
+                    websites for foundations, celebrations (WishSite), and
+                    brands.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <h4 data-i18n="exp_ih_title">Innovations Hub Nashik</h4>
+                  <span class="timeline-period" data-i18n="exp_ih_period"
+                    >Jan 2024 | AWS / DevOps Intern</span
+                  >
+                  <p data-i18n="exp_ih_desc">
+                    Hands-on experience with AWS services, CI/CD pipelines, and
+                    DevOps practices.
+                  </p>
+                </div>
+              </div>
+
+              <h3 class="timeline-subheading" data-i18n="edu_heading">
+                Education
+              </h3>
+              <div class="education-timeline">
+                <div class="timeline-item">
+                  <h4 data-i18n="edu_avcoe_title">
+                    Amrutvahini College of Engineering
+                  </h4>
+                  <span class="timeline-period" data-i18n="edu_avcoe_period"
+                    >2021 - 2025 | B.E. Computer Engineering</span
+                  >
+                  <p>
+                    <span data-i18n="label_cgpa">CGPA:</span>
+                    <span class="percentage">8.0</span>
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <h4 data-i18n="edu_hs_title">Shree A P Patel HighSchool</h4>
+                  <span class="timeline-period" data-i18n="edu_hs_period"
+                    >2019 - 2021 | High School</span
+                  >
+                  <p>
+                    <span data-i18n="label_percentage">Percentage:</span>
+                    <span class="percentage">88.83%</span> |
+                    <span data-i18n="label_rank">Rank:</span>
+                    <span class="percentage">1</span>
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <h4 data-i18n="edu_db_title">Don Bosco School</h4>
+                  <span class="timeline-period" data-i18n="edu_db_period"
+                    >2009 - 2019 | School</span
+                  >
+                  <p>
+                    <span data-i18n="label_percentage">Percentage:</span>
+                    <span class="percentage">90.60%</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="skills_title">Skills &amp; Expertise</h2>
+            <p data-i18n="skills_subtitle">
+              Enterprise ERP administration, software engineering, and web
+              development skills gained through work, studio projects, and
+              education.
+            </p>
+          </div>
+
+          <!-- Auto-scrolling Skills -->
+          <div class="skills-section">
+            <div class="skills-track">
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fas fa-server" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">Oracle JDE CNC</div>
+                <div class="skill-type" data-i18n="skill_type_erp">
+                  Enterprise ERP
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fas fa-database" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">Oracle DB</div>
+                <div class="skill-type" data-i18n="skill_type_db">Database</div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fab fa-java" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">Java</div>
+                <div class="skill-type" data-i18n="skill_type_backend">
+                  Backend
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fab fa-aws" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">AWS</div>
+                <div class="skill-type" data-i18n="skill_type_cloud">Cloud</div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fas fa-code-branch" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">DevOps</div>
+                <div class="skill-type" data-i18n="skill_type_ops">
+                  Operations
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fab fa-html5" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">HTML / CSS</div>
+                <div class="skill-type" data-i18n="skill_type_frontend">
+                  Frontend
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fab fa-js" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">JavaScript</div>
+                <div class="skill-type" data-i18n="skill_type_frontend">
+                  Frontend
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fab fa-python" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">Python</div>
+                <div class="skill-type" data-i18n="skill_type_prog">
+                  Programming
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fas fa-chart-line" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">Power BI</div>
+                <div class="skill-type" data-i18n="skill_type_analytics">
+                  Analytics
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-icon">
+                  <i class="fab fa-jira" aria-hidden="true"></i>
+                </div>
+                <div class="skill-name">Jira</div>
+                <div class="skill-type" data-i18n="skill_type_pm">
+                  Project Mgmt
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Languages Section -->
+          <div class="languages-section">
+            <h3 class="languages-heading">
+              <i class="fas fa-language" aria-hidden="true"></i>
+              <span data-i18n="languages_title">Languages</span>
+            </h3>
+            <div class="languages-container">
+              <div class="language-item">
+                <div class="language-icon">
+                  <i class="fas fa-globe" aria-hidden="true"></i>
+                </div>
+                <div class="language-name" data-i18n="lang_en_name">English</div>
+                <div class="language-level" data-i18n="lang_en_level">
+                  Professional Proficiency
+                </div>
+              </div>
+              <div class="language-item">
+                <div class="language-icon">
+                  <i class="fas fa-flag" aria-hidden="true"></i>
+                </div>
+                <div class="language-name" data-i18n="lang_hi_name">Hindi</div>
+                <div class="language-level" data-i18n="lang_hi_level">
+                  Native Speaker
+                </div>
+              </div>
+              <div class="language-item">
+                <div class="language-icon">
+                  <i class="fas fa-landmark" aria-hidden="true"></i>
+                </div>
+                <div class="language-name" data-i18n="lang_mr_name">Marathi</div>
+                <div class="language-level" data-i18n="lang_mr_level">
+                  Native Speaker
+                </div>
+              </div>
+              <div class="language-item">
+                <div class="language-icon">
+                  <i class="fas fa-hand-paper" aria-hidden="true"></i>
+                </div>
+                <div class="language-name" data-i18n="lang_braille_name">
+                  Braille
+                </div>
+                <div class="language-level" data-i18n="lang_braille_level">
+                  Basic Knowledge
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements Section -->
+      <section id="achievements">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="ach_title">Achievements</h2>
+            <p data-i18n="ach_subtitle">
+              Recognition and accomplishments in academics, national technology
+              competitions, and beyond.
+            </p>
+          </div>
+          <div class="achievements-grid">
+            <article class="achievement-card highlight">
+              <div class="achievement-icon">
+                <i class="fas fa-trophy" aria-hidden="true"></i>
+              </div>
+              <h3 data-i18n="ach_sih24_title">
+                Smart India Hackathon 2024 Winner
+              </h3>
+              <p data-i18n="ach_sih24_desc">
+                Led a team to victory in the national-level Smart India
+                Hackathon 2024 with an innovative tech solution addressing a
+                critical government problem.
+              </p>
+              <span class="reward" data-i18n="ach_sih24_reward"
+                >Reward: ₹1,00,000 cash prize + Internship offers</span
+              >
+              <div class="certificate-preview">
+                <i class="fas fa-certificate" aria-hidden="true"></i>
+                <p data-i18n="ach_sih24_cert">
+                  Certificate of Excellence - National Level Winner
+                </p>
+                <a
+                  href="#"
+                  class="view-certificate"
+                  data-certificate="sih2024"
+                >
+                  <i class="fas fa-eye" aria-hidden="true"></i>
+                  <span data-i18n="btn_view_cert">View Certificate</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon">
+                <i class="fas fa-medal" aria-hidden="true"></i>
+              </div>
+              <h3 data-i18n="ach_sih22_title">
+                Smart India Hackathon 2022 Grand Finalist
+              </h3>
+              <p data-i18n="ach_sih22_desc">
+                Selected as a grand finalist among top teams nationwide.
+                Presented our solution to industry experts and government
+                officials.
+              </p>
+              <div class="certificate-preview">
+                <i class="fas fa-award" aria-hidden="true"></i>
+                <p data-i18n="ach_sih22_cert">
+                  Certificate of Participation - Grand Finalist
+                </p>
+                <a
+                  href="#"
+                  class="view-certificate"
+                  data-certificate="sih2022"
+                >
+                  <i class="fas fa-eye" aria-hidden="true"></i>
+                  <span data-i18n="btn_view_cert">View Certificate</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon">
+                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+              </div>
+              <h3 data-i18n="ach_gate_title">GATE CS Qualified</h3>
+              <p data-i18n="ach_gate_desc">
+                Successfully qualified the Graduate Aptitude Test in Engineering
+                (GATE) in Computer Science, demonstrating strong fundamentals.
+              </p>
+              <div class="certificate-preview">
+                <i class="fas fa-scroll" aria-hidden="true"></i>
+                <p data-i18n="ach_gate_cert">GATE CS Qualified Certificate</p>
+                <a href="#" class="view-certificate" data-certificate="gate">
+                  <i class="fas fa-eye" aria-hidden="true"></i>
+                  <span data-i18n="btn_view_cert">View Certificate</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon">
+                <i class="fas fa-swimmer" aria-hidden="true"></i>
+              </div>
+              <h3 data-i18n="ach_swim_title">State Level Swimmer</h3>
+              <p data-i18n="ach_swim_desc">
+                Completed 2km and 5km long-distance sea swimming competitions at
+                state level, demonstrating discipline and endurance.
+              </p>
+              <div class="certificate-preview">
+                <i class="fas fa-water" aria-hidden="true"></i>
+                <p data-i18n="ach_swim_cert">
+                  Swimming Achievement Certificates
+                </p>
+                <a
+                  href="#"
+                  class="view-certificate"
+                  data-certificate="swimming"
+                >
+                  <i class="fas fa-eye" aria-hidden="true"></i>
+                  <span data-i18n="btn_view_certs">View Certificates</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Toggle for More Achievements -->
+          <button type="button" class="toggle-btn" id="toggleAchievements">
+            <span data-i18n="btn_more_ach">More Achievements</span>
+            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+          </button>
+
+          <!-- More Achievements Section -->
+          <div class="more-achievements" id="moreAchievements">
+            <div class="more-achievements-grid">
+              <div class="achievement-small-card">
+                <div class="achievement-small-icon">
+                  <i class="fas fa-award" aria-hidden="true"></i>
+                </div>
+                <h4 data-i18n="ach_sm1_title">High School Topper</h4>
+                <p data-i18n="ach_sm1_desc">Rank 1 in High School with 88.83%</p>
+              </div>
+
+              <div class="achievement-small-card">
+                <div class="achievement-small-icon">
+                  <i class="fas fa-star" aria-hidden="true"></i>
+                </div>
+                <h4 data-i18n="ach_sm2_title">Academic Excellence</h4>
+                <p data-i18n="ach_sm2_desc">90.60% in School (Don Bosco)</p>
+              </div>
+
+              <div class="achievement-small-card">
+                <div class="achievement-small-icon">
+                  <i class="fas fa-building" aria-hidden="true"></i>
+                </div>
+                <h4 data-i18n="ach_sm3_title">MSME Founder</h4>
+                <p data-i18n="ach_sm3_desc">
+                  Udyam-registered Rupraj Web Studio
                 </p>
               </div>
-              <div class="timeline-item">
-                <h4>Don Bosco School</h4>
-                <span class="timeline-period">2009 - 2019 | School</span>
-                <p>Percentage: <span class="percentage">90.60%</span></p>
-              </div>
-            </div>
 
-            <h3 style="margin-top: 30px">Professional Journey</h3>
-            <div class="timeline-item">
-              <h4>LTIMindtree</h4>
-              <span class="timeline-period"
-                >Nov 2025 - Present | Java Oracle Developer</span
-              >
-              <p>
-                Developing enterprise applications using Java and Oracle
-                technologies.
-              </p>
-            </div>
-            <div class="timeline-item">
-              <h4>Innovations Hub Nashik</h4>
-              <span class="timeline-period">Jan 2024 | AWS/DevOps Intern</span>
-              <p>
-                Hands-on experience with AWS services, CI/CD pipelines, and
-                DevOps practices.
-              </p>
+              <div class="achievement-small-card">
+                <div class="achievement-small-icon">
+                  <i class="fas fa-water" aria-hidden="true"></i>
+                </div>
+                <h4 data-i18n="ach_sm4_title">Open Water Swimming</h4>
+                <p data-i18n="ach_sm4_desc">
+                  2km &amp; 5km sea swimming completions
+                </p>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-      <div class="container">
-        <div class="section-header">
-          <h2>Skills & Expertise</h2>
-          <p>
-            Technical skills and languages acquired through education,
-            internships, and hands-on project experience.
-          </p>
-        </div>
-
-        <!-- Auto-scrolling Skills -->
-        <div class="skills-section">
-          <div class="skills-track">
-            <!-- Skills will be duplicated via JavaScript for infinite scroll -->
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fab fa-java"></i>
-              </div>
-              <div class="skill-name">Java</div>
-              <div class="skill-type">Backend</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fas fa-database"></i>
-              </div>
-              <div class="skill-name">Oracle</div>
-              <div class="skill-type">Database</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fab fa-aws"></i>
-              </div>
-              <div class="skill-name">AWS</div>
-              <div class="skill-type">Cloud</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fas fa-code-branch"></i>
-              </div>
-              <div class="skill-name">DevOps</div>
-              <div class="skill-type">Operations</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fab fa-html5"></i>
-              </div>
-              <div class="skill-name">HTML/CSS</div>
-              <div class="skill-type">Frontend</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fab fa-js"></i>
-              </div>
-              <div class="skill-name">JavaScript</div>
-              <div class="skill-type">Frontend</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fab fa-python"></i>
-              </div>
-              <div class="skill-name">Python</div>
-              <div class="skill-type">Programming</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fas fa-chart-line"></i>
-              </div>
-              <div class="skill-name">Power BI</div>
-              <div class="skill-type">Analytics</div>
-            </div>
-            <div class="skill-item">
-              <div class="skill-icon">
-                <i class="fab fa-jira"></i>
-              </div>
-              <div class="skill-name">Jira</div>
-              <div class="skill-type">Project Management</div>
-            </div>
+      <!-- Projects Section (Enhanced with Filters, Featured Banner, Live Domains & MSME Badge) -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="proj_title">Projects</h2>
+            <p data-i18n="proj_subtitle">
+              Live web studios, interactive celebration platforms, NGO portals,
+              and wellness applications I've designed and shipped.
+            </p>
           </div>
-        </div>
 
-        <!-- Languages Section - Centered -->
-        <div class="languages-section">
-          <h3
-            style="
-              text-align: center;
-              font-size: 1.8rem;
-              margin-bottom: 30px;
-              color: transparent;
-              background: linear-gradient(90deg, var(--primary), var(--accent));
-              -webkit-background-clip: text;
-              background-clip: text;
-            "
+          <!-- Category Filter Bar -->
+          <div
+            class="project-filters"
+            role="tablist"
+            aria-label="Filter projects by category"
           >
-            <i class="fas fa-language"></i> Languages
-          </h3>
-          <div class="languages-container">
-            <div class="language-item">
-              <div class="language-icon">
-                <i class="fas fa-globe"></i>
-              </div>
-              <div class="language-name">English</div>
-              <div class="language-level">Professional Proficiency</div>
-            </div>
-            <div class="language-item">
-              <div class="language-icon">
-                <i class="fas fa-flag"></i>
-              </div>
-              <div class="language-name">Hindi</div>
-              <div class="language-level">Native Speaker</div>
-            </div>
-            <div class="language-item">
-              <div class="language-icon">
-                <i class="fas fa-landmark"></i>
-              </div>
-              <div class="language-name">Marathi</div>
-              <div class="language-level">Native Speaker</div>
-            </div>
-            <div class="language-item">
-              <div class="language-icon">
-                <i class="fas fa-hand-paper"></i>
-              </div>
-              <div class="language-name">Braille</div>
-              <div class="language-level">Basic Knowledge</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Achievements Section -->
-    <section id="achievements">
-      <div class="container">
-        <div class="section-header">
-          <h2>Achievements</h2>
-          <p>
-            Recognition and accomplishments in academics, technology
-            competitions, and beyond.
-          </p>
-        </div>
-        <div class="achievements-grid">
-          <div class="achievement-card highlight">
-            <div class="achievement-icon">
-              <i class="fas fa-trophy"></i>
-            </div>
-            <h3>Smart India Hackathon 2024 Winner</h3>
-            <p>
-              Led a team to victory in the national-level Smart India Hackathon
-              2024 with an innovative tech solution addressing a critical
-              government problem.
-            </p>
-            <span class="reward"
-              >Reward: ₹1,00,000 cash prize + Internship offers</span
+            <button
+              type="button"
+              class="filter-btn active"
+              data-filter="all"
+              role="tab"
+              aria-selected="true"
             >
-
-            <div class="certificate-preview">
-              <i class="fas fa-certificate"></i>
-              <p>Certificate of Excellence - National Level Winner</p>
-              <a href="#" class="view-certificate" data-certificate="sih2024">
-                <i class="fas fa-eye"></i> View Certificate
-              </a>
-            </div>
-          </div>
-
-          <div class="achievement-card">
-            <div class="achievement-icon">
-              <i class="fas fa-medal"></i>
-            </div>
-            <h3>Smart India Hackathon 2022 Grand Finalist</h3>
-            <p>
-              Selected as a grand finalist among top teams nationwide. Presented
-              our solution to industry experts and government officials.
-            </p>
-
-            <div class="certificate-preview">
-              <i class="fas fa-award"></i>
-              <p>Certificate of Participation - Grand Finalist</p>
-              <a href="#" class="view-certificate" data-certificate="sih2022">
-                <i class="fas fa-eye"></i> View Certificate
-              </a>
-            </div>
-          </div>
-
-          <div class="achievement-card">
-            <div class="achievement-icon">
-              <i class="fas fa-graduation-cap"></i>
-            </div>
-            <h3>GATE CS Qualified</h3>
-            <p>
-              Successfully qualified the Graduate Aptitude Test in Engineering
-              (GATE) in Computer Science, demonstrating strong fundamentals.
-            </p>
-
-            <div class="certificate-preview">
-              <i class="fas fa-scroll"></i>
-              <p>GATE CS Qualified Certificate</p>
-              <a href="#" class="view-certificate" data-certificate="gate">
-                <i class="fas fa-eye"></i> View Certificate
-              </a>
-            </div>
-          </div>
-
-          <div class="achievement-card">
-            <div class="achievement-icon">
-              <i class="fas fa-swimmer"></i>
-            </div>
-            <h3>State Level Swimmer</h3>
-            <p>
-              Completed 2km and 5km long-distance sea swimming competitions at
-              state level, demonstrating discipline and endurance.
-            </p>
-
-            <div class="certificate-preview">
-              <i class="fas fa-water"></i>
-              <p>Swimming Achievement Certificates</p>
-              <a href="#" class="view-certificate" data-certificate="swimming">
-                <i class="fas fa-eye"></i> View Certificates
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Toggle for More Achievements -->
-        <button class="toggle-btn" id="toggleAchievements">
-          More Achievements <i class="fas fa-chevron-down"></i>
-        </button>
-
-        <!-- More Achievements Section -->
-        <div class="more-achievements" id="moreAchievements">
-          <div class="more-achievements-grid">
-            <div class="achievement-small-card">
-              <div class="achievement-small-icon">
-                <i class="fas fa-award"></i>
-              </div>
-              <h4>High School Topper</h4>
-              <p>Rank 1 in High School with 88.83%</p>
-            </div>
-
-            <div class="achievement-small-card">
-              <div class="achievement-small-icon">
-                <i class="fas fa-star"></i>
-              </div>
-              <h4>Academic Excellence</h4>
-              <p>90.60% in School (Don Bosco)</p>
-            </div>
-
-            <div class="achievement-small-card">
-              <div class="achievement-small-icon">
-                <i class="fas fa-code"></i>
-              </div>
-              <h4>Hackathon Experience</h4>
-              <p>Multiple national hackathon participations</p>
-            </div>
-
-            <div class="achievement-small-card">
-              <div class="achievement-small-icon">
-                <i class="fas fa-water"></i>
-              </div>
-              <h4>Swimming Certificates</h4>
-              <p>Long distance sea swimming achievements</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-      <div class="container">
-        <div class="section-header">
-          <h2>Projects</h2>
-          <p>
-            Real-world applications and solutions developed using various
-            technologies.
-          </p>
-        </div>
-        <div class="projects-grid">
-          <div class="project-card">
-            <div class="project-img">
-              <i class="fas fa-hand-holding-heart"></i>
-            </div>
-            <div class="project-content">
-              <h3>Prem Foundation Nashik</h3>
-              <p>
-                Official website for Prem Foundation Nashik, an NGO dedicated to
-                social causes. Developed with modern web technologies focusing
-                on performance and user experience.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">CSS3</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Responsive</span>
-                <span class="tech-tag">PHP</span>
-                <span class="tech-tag">MySQL</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://premfoundation.co.in"
-                  target="_blank"
-                  class="project-link"
-                >
-                  <i class="fas fa-external-link-alt"></i> Live Demo
-                </a>
-                <a href="#" class="project-link">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-img">
-              <i class="fas fa-music"></i>
-            </div>
-            <div class="project-content">
-              <h3>VerseCraft</h3>
-              <p>
-                A creative platform for music composition and collaboration.
-                Allows users to create, share, and collaborate on musical
-                projects with an intuitive interface.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">React</span>
-                <span class="tech-tag">Node.js</span>
-                <span class="tech-tag">MongoDB</span>
-                <span class="tech-tag">Express</span>
-                <span class="tech-tag">Socket.io</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://versecraft.vercel.app"
-                  target="_blank"
-                  class="project-link"
-                >
-                  <i class="fas fa-external-link-alt"></i> Live Demo
-                </a>
-                <a href="#" class="project-link">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-img">
-              <i class="fas fa-book"></i>
-            </div>
-            <div class="project-content">
-              <h3>Library Manager</h3>
-              <p>
-                A comprehensive library management system with book tracking,
-                member management, and transaction handling. Features include
-                automated reminders and reporting.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Java</span>
-                <span class="tech-tag">MySQL</span>
-                <span class="tech-tag">Swing GUI</span>
-                <span class="tech-tag">JDBC</span>
-                <span class="tech-tag">Reports</span>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link">
-                  <i class="fas fa-external-link-alt"></i> Live Demo
-                </a>
-                <a href="#" class="project-link">
-                  <i class="fab fa-github"></i> Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact-section" id="contact">
-      <div class="container">
-        <div class="section-header">
-          <h2>Get In Touch</h2>
-          <p>
-            I'm currently open to new opportunities and interesting projects.
-            Feel free to reach out!
-          </p>
-        </div>
-        <div class="contact-container">
-          <div class="contact-info">
-            <h3>Contact Information</h3>
-            <p>
-              Whether you have a project in mind, want to collaborate, or just
-              want to say hello, I'd love to hear from you!
-            </p>
-
-            <div class="contact-card">
-              <h4><i class="fas fa-map-marker-alt"></i> Location</h4>
-              <p>Nashik, Maharashtra, India</p>
-            </div>
-
-            <div class="contact-card">
-              <h4><i class="fas fa-envelope"></i> Email</h4>
-              <p>
-                <a href="mailto:mrshirsath18@gmail.com"
-                  >mrshirsath18@gmail.com</a
-                >
-              </p>
-
-              <p>Response time: Within 24 hours</p>
-            </div>
-
-            <div class="contact-card">
-              <h4><i class="fas fa-share-alt"></i> Connect With Me</h4>
-              <div class="social-links">
-                <a
-                  href="https://github.com/masterpiece-1802"
-                  target="_blank"
-                  class="social-link"
-                  title="GitHub"
-                >
-                  <i class="fab fa-github"></i>
-                </a>
-                <a
-                  href="https://linkedin.com/in/mohitshirsath18"
-                  target="_blank"
-                  class="social-link"
-                  title="LinkedIn"
-                >
-                  <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a
-                  href="https://instagram.com/masterpiece_1802"
-                  target="_blank"
-                  class="social-link"
-                  title="Instagram"
-                >
-                  <i class="fab fa-instagram"></i>
-                </a>
-                <a
-                  href="https://facebook.com"
-                  target="_blank"
-                  class="social-link"
-                  title="Facebook"
-                >
-                  <i class="fab fa-facebook-f"></i>
-                </a>
-                <a
-                  href="https://t.me"
-                  target="_blank"
-                  class="social-link"
-                  title="Telegram"
-                >
-                  <i class="fab fa-telegram"></i>
-                </a>
-                <a
-                  href="https://wa.me/917798072763"
-                  target="_blank"
-                  class="social-link"
-                  title="WhatsApp"
-                >
-                  <i class="fab fa-whatsapp"></i>
-                </a>
-                <a
-                  href="tel:+917798072763"
-                  target="_blank"
-                  class="social-link"
-                  title="WhatsApp"
-                >
-                  <i class="fas fa-phone"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="contact-form">
-            <h3>Send a Message</h3>
-            <p>
-              Have a question or want to work together? Fill out the form below
-              and I'll get back to you as soon as possible.
-            </p>
-
-            <form
-              action="https://formsubmit.co/mrshirsath18@gmail.com"
-              method="POST"
+              <span data-i18n="filter_all">All Projects</span>
+              <span class="filter-count">5</span>
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="studio"
+              role="tab"
+              aria-selected="false"
             >
-              <input
-                type="hidden"
-                name="_subject"
-                value="New Portfolio Contact - Mohit Shirsath"
-              />
-              <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_captcha" value="false" />
-              <input type="hidden" name="_next" value="#" />
+              <span data-i18n="filter_studio">Studio &amp; SaaS</span>
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="webapp"
+              role="tab"
+              aria-selected="false"
+            >
+              <span data-i18n="filter_webapp">Web Apps</span>
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="social"
+              role="tab"
+              aria-selected="false"
+            >
+              <span data-i18n="filter_social">NGO &amp; Social</span>
+            </button>
+          </div>
 
-              <div class="form-row">
+          <div class="projects-grid" id="projectsGrid">
+            <!-- 1. Rupraj (Featured / MSME Registered) -->
+            <article
+              class="project-card project-featured"
+              data-category="studio"
+            >
+              <div class="project-img banner-rupraj">
+                <span class="project-badge badge-featured">
+                  <i class="fas fa-certificate" aria-hidden="true"></i>
+                  <span data-i18n="badge_msme">MSME Registered</span>
+                </span>
+                <div class="project-banner-icon">
+                  <i class="fas fa-layer-group" aria-hidden="true"></i>
+                </div>
+                <span class="project-domain">rupraj.co.in</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta-row">
+                  <span class="project-status status-live">
+                    <span class="status-dot"></span>
+                    <span data-i18n="status_live">Live</span>
+                  </span>
+                  <span class="project-udyam" data-i18n="proj_rupraj_role"
+                    >Founder &amp; Lead Dev &bull; UDYAM-MH-23-0456834</span
+                  >
+                </div>
+                <h3 data-i18n="proj_rupraj_title">
+                  Rupraj &mdash; Independent Web Studio
+                </h3>
+                <p data-i18n="proj_rupraj_desc">
+                  My Udyam-registered MSME independent web studio building
+                  custom, fast, and memorable websites for foundations,
+                  celebrations, and businesses worldwide. Features dark/light
+                  themes and EN / मराठी / हिन्दी language support.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML5 / CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Multilingual (EN/HI/MR)</span>
+                  <span class="tech-tag">SEO &amp; Schema</span>
+                  <span class="tech-tag">Cloudflare</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://rupraj.co.in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-btn"
+                  >
+                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span data-i18n="btn_visit_site">Visit Live Site</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. WishSite -->
+            <article class="project-card" data-category="studio webapp">
+              <div class="project-img banner-wishsite">
+                <span class="project-badge">
+                  <i class="fas fa-gift" aria-hidden="true"></i>
+                  <span data-i18n="badge_product">Rupraj Product</span>
+                </span>
+                <div class="project-banner-icon">
+                  <i class="fas fa-birthday-cake" aria-hidden="true"></i>
+                </div>
+                <span class="project-domain">wishsite.in</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta-row">
+                  <span class="project-status status-live">
+                    <span class="status-dot"></span>
+                    <span data-i18n="status_live">Live</span>
+                  </span>
+                  <span class="project-udyam" data-i18n="proj_wish_meta"
+                    >Interactive Celebration Platform</span
+                  >
+                </div>
+                <h3 data-i18n="proj_wish_title">WishSite</h3>
+                <p data-i18n="proj_wish_desc">
+                  Create personal, interactive wish-sites for birthdays,
+                  anniversaries, and milestones — blow out a candle with your
+                  mic, pop balloons, reveal photos &amp; hidden messages. Free
+                  preview with one-time pricing starting at ₹49.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">Web Audio API</span>
+                  <span class="tech-tag">Interactive UI</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">WhatsApp Share</span>
+                  <span class="tech-tag">EN / हिं</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://wishsite.in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-btn"
+                  >
+                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span data-i18n="btn_visit_site">Visit Live Site</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. Prem Foundation Nashik -->
+            <article class="project-card" data-category="social">
+              <div class="project-img banner-prem">
+                <span class="project-badge">
+                  <i class="fas fa-heart" aria-hidden="true"></i>
+                  <span data-i18n="badge_ngo">NGO Client</span>
+                </span>
+                <div class="project-banner-icon">
+                  <i class="fas fa-hand-holding-heart" aria-hidden="true"></i>
+                </div>
+                <span class="project-domain">premfoundation.co.in</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta-row">
+                  <span class="project-status status-live">
+                    <span class="status-dot"></span>
+                    <span data-i18n="status_live">Live</span>
+                  </span>
+                  <span class="project-udyam" data-i18n="proj_prem_meta"
+                    >Community &amp; Elderly Care</span
+                  >
+                </div>
+                <h3 data-i18n="proj_prem_title">Prem Foundation Nashik</h3>
+                <p data-i18n="proj_prem_desc">
+                  Official website for Prem Foundation Nashik, an NGO empowering
+                  communities since 2012 through rural education, women's
+                  livelihood programs, and elderly care at Premangan Old Age
+                  Home.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Responsive</span>
+                  <span class="tech-tag">SEO</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://premfoundation.co.in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-btn"
+                  >
+                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span data-i18n="btn_visit_site">Visit Live Site</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4. Happitude -->
+            <article class="project-card" data-category="webapp social">
+              <div class="project-img banner-happitude">
+                <span class="project-badge">
+                  <i class="fas fa-sun" aria-hidden="true"></i>
+                  <span data-i18n="badge_wellness">Wellness App</span>
+                </span>
+                <div class="project-banner-icon">
+                  <i class="fas fa-smile-beam" aria-hidden="true"></i>
+                </div>
+                <span class="project-domain">happitude.pages.dev</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta-row">
+                  <span class="project-status status-live">
+                    <span class="status-dot"></span>
+                    <span data-i18n="status_live">Live</span>
+                  </span>
+                  <span class="project-udyam" data-i18n="proj_hap_meta"
+                    >Team Captivators &bull; AVCOE</span
+                  >
+                </div>
+                <h3 data-i18n="proj_hap_title">Happitude</h3>
+                <p data-i18n="proj_hap_desc">
+                  An interactive happiness and mental wellness web app ("How
+                  Happy Are You?") featuring a self-assessment quiz, practical
+                  mood-boosting insights, activities, curated quotes, and daily
+                  positivity tips.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Quiz Engine</span>
+                  <span class="tech-tag">Cloudflare Pages</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://happitude.pages.dev"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-btn"
+                  >
+                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span data-i18n="btn_visit_site">Visit Live Site</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5. VerseCraft -->
+            <article class="project-card" data-category="webapp">
+              <div class="project-img banner-versecraft">
+                <span class="project-badge">
+                  <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+                  <span data-i18n="badge_creative">Creative Platform</span>
+                </span>
+                <div class="project-banner-icon">
+                  <i class="fas fa-music" aria-hidden="true"></i>
+                </div>
+                <span class="project-domain">versecraft.vercel.app</span>
+              </div>
+              <div class="project-content">
+                <div class="project-meta-row">
+                  <span class="project-status status-archived">
+                    <span class="status-dot"></span>
+                    <span data-i18n="status_web">Web Project</span>
+                  </span>
+                  <span class="project-udyam" data-i18n="proj_verse_meta"
+                    >Full-Stack App</span
+                  >
+                </div>
+                <h3 data-i18n="proj_verse_title">VerseCraft</h3>
+                <p data-i18n="proj_verse_desc">
+                  A creative platform for music composition and collaboration.
+                  Allows users to create, share, and collaborate on musical
+                  projects with an intuitive real-time interface.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">React</span>
+                  <span class="tech-tag">Node.js</span>
+                  <span class="tech-tag">MongoDB</span>
+                  <span class="tech-tag">Express</span>
+                  <span class="tech-tag">Socket.io</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://versecraft.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link-btn"
+                  >
+                    <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    <span data-i18n="btn_visit_site">Visit Live Site</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <div class="section-header">
+            <h2 data-i18n="contact_title">Get In Touch</h2>
+            <p data-i18n="contact_subtitle">
+              Open to enterprise opportunities, custom website inquiries through
+              Rupraj, and interesting collaborations. Feel free to reach out!
+            </p>
+          </div>
+          <div class="contact-container">
+            <div class="contact-info">
+              <h3 data-i18n="contact_info_heading">Contact Information</h3>
+              <p data-i18n="contact_info_desc">
+                Whether you have a project in mind, want to collaborate, or just
+                want to say hello, I'd love to hear from you!
+              </p>
+
+              <div class="contact-card">
+                <h4>
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                  <span data-i18n="contact_loc_label">Location</span>
+                </h4>
+                <p data-i18n="contact_loc_val">Nashik, Maharashtra, India</p>
+              </div>
+
+              <div class="contact-card">
+                <h4>
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <span data-i18n="contact_email_label">Email</span>
+                </h4>
+                <p>
+                  <a href="mailto:mrshirsath18@gmail.com"
+                    >mrshirsath18@gmail.com</a
+                  >
+                </p>
+                <p>
+                  <span data-i18n="contact_studio_label">Studio:</span>
+                  <a href="mailto:ruprajtech@gmail.com">ruprajtech@gmail.com</a>
+                </p>
+                <p data-i18n="contact_response_time">
+                  Response time: Within 24 hours
+                </p>
+              </div>
+
+              <div class="contact-card">
+                <h4>
+                  <i class="fas fa-share-alt" aria-hidden="true"></i>
+                  <span data-i18n="contact_connect_label">Connect With Me</span>
+                </h4>
+                <div class="social-links">
+                  <a
+                    href="https://github.com/masterpiece-1802"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    title="GitHub"
+                    aria-label="GitHub"
+                  >
+                    <i class="fab fa-github" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://linkedin.com/in/mohitshirsath18"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    title="LinkedIn"
+                    aria-label="LinkedIn"
+                  >
+                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://rupraj.co.in"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    title="Rupraj Web Studio"
+                    aria-label="Rupraj Web Studio"
+                  >
+                    <i class="fas fa-globe" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://instagram.com/masterpiece_1802"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    title="Instagram"
+                    aria-label="Instagram"
+                  >
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://twitter.com/MohitShirsath2"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    title="X / Twitter"
+                    aria-label="X / Twitter"
+                  >
+                    <i class="fab fa-twitter" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="https://wa.me/917798072763"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                    title="WhatsApp"
+                    aria-label="WhatsApp"
+                  >
+                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    href="tel:+917798072763"
+                    class="social-link"
+                    title="Phone"
+                    aria-label="Call Mohit"
+                  >
+                    <i class="fas fa-phone" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form">
+              <h3 data-i18n="form_heading">Send a Message</h3>
+              <p data-i18n="form_desc">
+                Have a question or want to work together? Fill out the form
+                below and I'll get back to you as soon as possible.
+              </p>
+
+              <form
+                action="https://formsubmit.co/mrshirsath18@gmail.com"
+                method="POST"
+              >
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="New Portfolio Contact - Mohit Shirsath"
+                />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_next" value="#" />
+
+                <div class="form-row">
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    data-i18n-placeholder="form_name"
+                    aria-label="Your Name"
+                    required
+                  />
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    data-i18n-placeholder="form_email"
+                    aria-label="Your Email"
+                    required
+                  />
+                </div>
+
                 <input
                   type="text"
-                  name="name"
-                  placeholder="Your Name"
+                  name="subject"
+                  placeholder="Subject"
+                  data-i18n-placeholder="form_subject"
+                  aria-label="Subject"
                   required
                 />
-                <input
-                  type="email"
-                  name="email"
-                  placeholder="Your Email"
+                <textarea
+                  name="message"
+                  placeholder="Your Message"
+                  data-i18n-placeholder="form_message"
+                  aria-label="Your Message"
                   required
-                />
-              </div>
+                ></textarea>
 
-              <input
-                type="text"
-                name="subject"
-                placeholder="Subject"
-                required
-              />
-              <textarea
-                name="message"
-                placeholder="Your Message"
-                required
-              ></textarea>
-
-              <button type="submit" class="btn" style="width: 100%">
-                <i class="fas fa-paper-plane"></i> Send Message
-              </button>
-            </form>
+                <button type="submit" class="btn" style="width: 100%">
+                  <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                  <span data-i18n="form_submit">Send Message</span>
+                </button>
+              </form>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
     <!-- Footer -->
     <footer>
       <div class="container">
-        <p>&copy; 2025 Mohit Raju Shirsath. All rights reserved.</p>
-        <p>
-          Designed with
-          <i class="fas fa-heart" style="color: var(--accent)"></i> and
-          <i class="fas fa-code" style="color: var(--primary)"></i> by Mohit
-          Shirsath
+        <p data-i18n="footer_copy">
+          &copy; 2026 Mohit Raju Shirsath. All rights reserved.
+        </p>
+        <p data-i18n="footer_made">
+          Designed with passion &amp; code in Nashik &bull; Powered by
+          <a
+            href="https://rupraj.co.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            >Rupraj</a
+          >
         </p>
       </div>
     </footer>
 
-    <!-- Download Resume Button -->
-    <a href="resume.pdf" download class="resume-download" id="resumeDownload">
-      <i class="fas fa-download"></i>
-      <span>Download Resume</span>
+    <!-- Floating Download Resume Button -->
+    <a
+      href="resume.pdf"
+      download
+      class="resume-download"
+      id="resumeDownload"
+      aria-label="Download Resume"
+    >
+      <i class="fas fa-download" aria-hidden="true"></i>
+      <span data-i18n="resume_tooltip">Download Resume</span>
     </a>
 
-    <script src="main.js"></script>
+    <script src="main.js" defer></script>
   </body>
 </html>
