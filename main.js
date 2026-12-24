@@ -30,7 +30,6 @@ const TRANSLATIONS = {
     chapter_03: "03 // Milestones",
     chapter_04: "04 // Selected Work",
     chapter_05: "05 // Let's Connect",
-    chip_sih: "SIH '24 Winner",
     scroll_cue: "Scroll to explore",
 
     hero_badge: '<i class="fas fa-terminal"></i> Oracle JDE CNC at LTM &bull; Rupraj Founder',
@@ -331,7 +330,6 @@ const TRANSLATIONS = {
     chapter_03: "03 // प्रमुख उपलब्धियाँ",
     chapter_04: "04 // चयनित कार्य",
     chapter_05: "05 // संपर्क करें",
-    chip_sih: "SIH '24 विजेता",
     scroll_cue: "नीचे स्क्रॉल करें",
 
     hero_badge: '<i class="fas fa-terminal"></i> LTM में Oracle JDE CNC &bull; Rupraj संस्थापक',
@@ -625,7 +623,6 @@ const TRANSLATIONS = {
     chapter_03: "03 // महत्त्वाचे टप्पे",
     chapter_04: "04 // निवडक प्रकल्प",
     chapter_05: "05 // संपर्क साधा",
-    chip_sih: "SIH '24 विजेता",
     scroll_cue: "खाली स्क्रोल करा",
 
     hero_badge: '<i class="fas fa-terminal"></i> LTM मध्ये Oracle JDE CNC &bull; Rupraj संस्थापक',
