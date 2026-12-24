@@ -1,7 +1,8 @@
 /* =========================================================
    Mohit Raju Shirsath — Portfolio Interactive Logic
-   Features: Dark/Light Theme (default Dark), EN/HI/MR i18n,
-   Vanta.js reactive themes, Project Filters, Cert Modal
+   Themes: Cyber Obsidian (Dark Default) & Royal Jewel (Light)
+   Features: EN/HI/MR i18n, Vanta.js, Scroll Reveal, Counters,
+   3D Tilt & Spotlight, Timeline Draw, Case-Study Modal
    ========================================================= */
 
 const STORAGE_THEME_KEY = "portfolio-theme";
@@ -23,6 +24,14 @@ const TRANSLATIONS = {
     nav_achievements: "Achievements",
     nav_projects: "Projects",
     nav_contact: "Contact",
+
+    chapter_01: "01 // The Journey",
+    chapter_02: "02 // The Arsenal",
+    chapter_03: "03 // Milestones",
+    chapter_04: "04 // Selected Work",
+    chapter_05: "05 // Let's Connect",
+    chip_sih: "SIH '24 Winner",
+    scroll_cue: "Scroll to explore",
 
     hero_badge: '<i class="fas fa-terminal"></i> Oracle JDE CNC at LTM &bull; Rupraj Founder',
     hero_greeting: "Hi, I'm",
@@ -60,10 +69,6 @@ const TRANSLATIONS = {
     exp_ltm_period: "Nov 2025 - Present | Oracle JDE CNC",
     exp_ltm_desc:
       "Working in Oracle JD Edwards EnterpriseOne CNC administration, managing enterprise environments, package deployments, system health, and Oracle-backed solutions.",
-    exp_rupraj_title: 'Rupraj <span class="org-note">(MSME Registered)</span>',
-    exp_rupraj_period: "2026 - Present | Founder & Lead Developer",
-    exp_rupraj_desc:
-      "Independent web studio (UDYAM-MH-23-0456834) crafting custom websites for foundations, celebrations (WishSite), and brands.",
     exp_ih_title: "Innovations Hub Nashik",
     exp_ih_period: "Jan 2024 | AWS / DevOps Intern",
     exp_ih_desc:
@@ -150,7 +155,11 @@ const TRANSLATIONS = {
     badge_ngo: "NGO Client",
     badge_wellness: "Wellness App",
     badge_creative: "Creative Platform",
+    hl_udyam: "Udyam MSME",
+    hl_multilang: "EN / मराठी / हिन्दी",
+    hl_worldwide: "Worldwide Studio",
     btn_visit_site: "Visit Live Site",
+    btn_case_study: "Case Study",
 
     proj_rupraj_role: "Founder & Lead Dev &bull; UDYAM-MH-23-0456834",
     proj_rupraj_title: "Rupraj &mdash; Independent Web Studio",
@@ -201,8 +210,8 @@ const TRANSLATIONS = {
       'Designed with passion &amp; code in Nashik &bull; Powered by <a href="https://rupraj.co.in" target="_blank" rel="noopener noreferrer" class="footer-link">Rupraj</a>',
     resume_tooltip: "Download Resume",
 
-    theme_to_light: "Switch to light theme",
-    theme_to_dark: "Switch to dark theme",
+    theme_to_light: "Switch to royal light theme",
+    theme_to_dark: "Switch to cyber dark theme",
     cert_preview_prefix: "Certificate Preview",
     cert_desc_label: "Description",
     cert_details_label: "Details",
@@ -238,6 +247,73 @@ const TRANSLATIONS = {
           "Issued by: Maharashtra State Swimming Association<br>Events: 2km & 5km Sea Swimming<br>Years: 2022, 2023<br>Category: Open Water Swimming",
       },
     },
+    project_cases: {
+      rupraj: {
+        domain: "rupraj.co.in • MSME UDYAM-MH-23-0456834",
+        title: "Rupraj — Independent Web Studio",
+        summary:
+          "Founded as a Micro Enterprise registered under Udyam (Government of India MSME), Rupraj crafts custom, fast, and story-driven websites for NGOs, celebration products, and ambitious businesses worldwide.",
+        highlights: [
+          "Official MSME Micro Enterprise registration (NIC 62012 - Web-page designing).",
+          "Built with Light/Dark theming and English, Marathi & Hindi language support.",
+          "Flagship studio behind Prem Foundation Nashik and WishSite.",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "SEO & Schema", "Multilingual", "Cloudflare"],
+        url: "https://rupraj.co.in",
+      },
+      wishsite: {
+        domain: "wishsite.in • Rupraj Product",
+        title: "WishSite — Interactive Celebrations",
+        summary:
+          "A playful alternative to static greeting cards: users craft personalized celebration links where loved ones blow out a birthday candle using their microphone, pop balloons, and uncover hidden photos & notes.",
+        highlights: [
+          "Real-time Web Audio API candle blowing interaction with mobile support.",
+          "No forced account sign-up — free preview and permanent link sharing.",
+          "Simple one-time pricing starting at ₹49 with WhatsApp & social sharing.",
+        ],
+        tech: ["Web Audio API", "Interactive UI", "JavaScript", "WhatsApp Share", "EN / हिं"],
+        url: "https://wishsite.in",
+      },
+      prem: {
+        domain: "premfoundation.co.in • NGO Client",
+        title: "Prem Foundation Nashik",
+        summary:
+          "A warm, accessible digital home for Prem Foundation Nashik — an NGO uplifting communities since 2012 through rural education, women's livelihood initiatives, and compassionate care at Premangan Old Age Home.",
+        highlights: [
+          "Clear storytelling across community care, education, and livelihood programs.",
+          "Mobile-first responsive layout designed for donors, families, and volunteers.",
+          "Search-optimized metadata for strong local Nashik discoverability.",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "Responsive Design", "Local SEO"],
+        url: "https://premfoundation.co.in",
+      },
+      happitude: {
+        domain: "happitude.pages.dev • Team Captivators",
+        title: "Happitude — Mental Wellness Web App",
+        summary:
+          "Created by Team Captivators at Amrutvahini College of Engineering, Happitude invites visitors to reflect with an interactive happiness self-test and explore practical insights, mood-boosting activities, and uplifting quotes.",
+        highlights: [
+          "Interactive 'How Happy Are You?' self-assessment quiz flow.",
+          "Dedicated sections for Insights, Activities, Quotes, and daily positivity Tips.",
+          "Fast global static delivery powered by Cloudflare Pages.",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "Quiz Engine", "Cloudflare Pages"],
+        url: "https://happitude.pages.dev",
+      },
+      versecraft: {
+        domain: "versecraft.vercel.app • Full-Stack App",
+        title: "VerseCraft — Music Collaboration",
+        summary:
+          "A collaborative creative workspace concept built for composing, organizing, and sharing musical ideas together in real time with a clean modern interface.",
+        highlights: [
+          "Full-stack architecture connecting React frontend with Node.js & MongoDB.",
+          "Designed for real-time collaborative sessions via Socket.io.",
+          "Intuitive project management tailored to music creators.",
+        ],
+        tech: ["React", "Node.js", "MongoDB", "Express", "Socket.io"],
+        url: "https://versecraft.vercel.app",
+      },
+    },
   },
 
   hi: {
@@ -249,6 +325,14 @@ const TRANSLATIONS = {
     nav_achievements: "उपलब्धियाँ",
     nav_projects: "प्रोजेक्ट्स",
     nav_contact: "संपर्क",
+
+    chapter_01: "01 // मेरी यात्रा",
+    chapter_02: "02 // कौशल समूह",
+    chapter_03: "03 // प्रमुख उपलब्धियाँ",
+    chapter_04: "04 // चयनित कार्य",
+    chapter_05: "05 // संपर्क करें",
+    chip_sih: "SIH '24 विजेता",
+    scroll_cue: "नीचे स्क्रॉल करें",
 
     hero_badge: '<i class="fas fa-terminal"></i> LTM में Oracle JDE CNC &bull; Rupraj संस्थापक',
     hero_greeting: "नमस्ते, मैं हूँ",
@@ -286,10 +370,6 @@ const TRANSLATIONS = {
     exp_ltm_period: "नवंबर 2025 - वर्तमान | Oracle JDE CNC",
     exp_ltm_desc:
       "Oracle JD Edwards EnterpriseOne CNC प्रशासन, एंटरप्राइज़ एनवायरनमेंट प्रबंधन, पैकेज डिप्लॉयमेंट, सिस्टम हेल्थ और Oracle आधारित समाधानों पर कार्य।",
-    exp_rupraj_title: 'Rupraj <span class="org-note">(MSME पंजीकृत)</span>',
-    exp_rupraj_period: "2026 - वर्तमान | संस्थापक और प्रमुख डेवलपर",
-    exp_rupraj_desc:
-      "उद्यम-पंजीकृत स्वतंत्र वेब स्टूडियो (UDYAM-MH-23-0456834) जो फाउंडेशन, सेलिब्रेशन प्लेटफॉर्म (WishSite) और व्यवसायों के लिए कस्टम वेबसाइट बनाता है।",
     exp_ih_title: "इनोवेशन हब नाशिक",
     exp_ih_period: "जनवरी 2024 | AWS / DevOps इंटर्न",
     exp_ih_desc:
@@ -375,7 +455,11 @@ const TRANSLATIONS = {
     badge_ngo: "NGO क्लाइंट",
     badge_wellness: "वेलनेस ऐप",
     badge_creative: "क्रिएटिव प्लेटफॉर्म",
+    hl_udyam: "उद्यम MSME",
+    hl_multilang: "EN / मराठी / हिन्दी",
+    hl_worldwide: "वैश्विक स्टूडियो",
     btn_visit_site: "लाइव साइट देखें",
+    btn_case_study: "विवरण देखें",
 
     proj_rupraj_role: "संस्थापक और प्रमुख डेवलपर &bull; UDYAM-MH-23-0456834",
     proj_rupraj_title: "Rupraj &mdash; स्वतंत्र वेब स्टूडियो",
@@ -425,8 +509,8 @@ const TRANSLATIONS = {
       'नाशिक में जुनून और कोड से निर्मित &bull; <a href="https://rupraj.co.in" target="_blank" rel="noopener noreferrer" class="footer-link">Rupraj</a> द्वारा संचालित',
     resume_tooltip: "रिज़्यूमे डाउनलोड करें",
 
-    theme_to_light: "लाइट थीम पर जाएँ",
-    theme_to_dark: "डार्क थीम पर जाएँ",
+    theme_to_light: "रॉयल लाइट थीम पर जाएँ",
+    theme_to_dark: "साइबर डार्क थीम पर जाएँ",
     cert_preview_prefix: "प्रमाणपत्र प्रीव्यू",
     cert_desc_label: "विवरण",
     cert_details_label: "जानकारी",
@@ -457,6 +541,73 @@ const TRANSLATIONS = {
           "जारीकर्ता: महाराष्ट्र राज्य तैराकी संघ<br>इवेंट: 2 किमी और 5 किमी समुद्री तैराकी<br>वर्ष: 2022, 2023<br>श्रेणी: ओपन वॉटर तैराकी",
       },
     },
+    project_cases: {
+      rupraj: {
+        domain: "rupraj.co.in • MSME UDYAM-MH-23-0456834",
+        title: "Rupraj — स्वतंत्र वेब स्टूडियो",
+        summary:
+          "भारत सरकार के MSME उद्यम में पंजीकृत मेरा स्वतंत्र वेब स्टूडियो, जो NGO, सेलिब्रेशन प्लेटफॉर्म और व्यवसायों के लिए कस्टम वेबसाइट डिज़ाइन करता है।",
+        highlights: [
+          "आधिकारिक उद्यम पंजीकरण (NIC 62012 - वेब-पेज डिज़ाइनिंग)।",
+          "लाइट/डार्क थीम और अंग्रेज़ी, मराठी व हिन्दी भाषा समर्थन।",
+          "प्रेम फाउंडेशन नाशिक और WishSite के पीछे का प्रमुख स्टूडियो।",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "SEO & Schema", "Multilingual", "Cloudflare"],
+        url: "https://rupraj.co.in",
+      },
+      wishsite: {
+        domain: "wishsite.in • Rupraj उत्पाद",
+        title: "WishSite — इंटरैक्टिव सेलिब्रेशन",
+        summary:
+          "स्थिर ग्रीटिंग कार्ड का आधुनिक विकल्प: अपने प्रियजनों के लिए व्यक्तिगत लिंक बनाएँ जहाँ वे माइक से मोमबत्ती बुझा सकते हैं, गुब्बारे फोड़ सकते हैं और छुपे फ़ोटो व संदेश देख सकते हैं।",
+        highlights: [
+          "मोबाइल सपोर्ट के साथ रीयल-टाइम Web Audio API मोमबत्ती इंटरैक्शन।",
+          "मुफ़्त प्रीव्यू और बिना अकाउंट के स्थायी शेयर लिंक।",
+          "₹49 से एकमुश्त मूल्य, WhatsApp और सोशल शेयरिंग।",
+        ],
+        tech: ["Web Audio API", "Interactive UI", "JavaScript", "WhatsApp Share", "EN / हिं"],
+        url: "https://wishsite.in",
+      },
+      prem: {
+        domain: "premfoundation.co.in • NGO क्लाइंट",
+        title: "प्रेम फाउंडेशन नाशिक",
+        summary:
+          "2012 से ग्रामीण शिक्षा, महिला आजीविका और प्रेमांगण वृद्धाश्रम के ज़रिए समाज की सेवा करने वाले NGO प्रेम फाउंडेशन नाशिक की वेबसाइट।",
+        highlights: [
+          "शिक्षा, आजीविका और वृद्ध सेवा की स्पष्ट प्रस्तुति।",
+          "दानदाताओं और परिवारों के लिए मोबाइल-फ्रेंडली डिज़ाइन।",
+          "नाशिक स्थानीय खोज के लिए SEO अनुकूलित।",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "Responsive Design", "Local SEO"],
+        url: "https://premfoundation.co.in",
+      },
+      happitude: {
+        domain: "happitude.pages.dev • टीम कैप्टिवेटर्स",
+        title: "Happitude — वेलनेस वेब ऐप",
+        summary:
+          "अमृतवाहिनी कॉलेज ऑफ इंजीनियरिंग की टीम कैप्टिवेटर्स द्वारा निर्मित इंटरैक्टिव खुशी और मानसिक स्वास्थ्य क्विज़ ऐप।",
+        highlights: [
+          "इंटरैक्टिव 'How Happy Are You?' स्व-मूल्यांकन क्विज़।",
+          "इनसाइट्स, गतिविधियाँ, उद्धरण और सकारात्मक सुझाव अनुभाग।",
+          "Cloudflare Pages पर तेज़ ग्लोबल होस्टिंग।",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "Quiz Engine", "Cloudflare Pages"],
+        url: "https://happitude.pages.dev",
+      },
+      versecraft: {
+        domain: "versecraft.vercel.app • फुल-स्टैक ऐप",
+        title: "VerseCraft — म्यूज़िक कोलेबोरेशन",
+        summary:
+          "संगीत रचनाओं को रीयल-टाइम में बनाने, साझा करने और सहयोगात्मक रूप से प्रबंधित करने का क्रिएटिव प्लेटफॉर्म।",
+        highlights: [
+          "React, Node.js और MongoDB आधारित फुल-स्टैक आर्किटेक्चर।",
+          "Socket.io द्वारा रीयल-टाइम सहयोग।",
+          "संगीत निर्माताओं के लिए सरल इंटरफ़ेस।",
+        ],
+        tech: ["React", "Node.js", "MongoDB", "Express", "Socket.io"],
+        url: "https://versecraft.vercel.app",
+      },
+    },
   },
 
   mr: {
@@ -468,6 +619,14 @@ const TRANSLATIONS = {
     nav_achievements: "कामगिरी",
     nav_projects: "प्रकल्प",
     nav_contact: "संपर्क",
+
+    chapter_01: "01 // माझा प्रवास",
+    chapter_02: "02 // कौशल्य भांडार",
+    chapter_03: "03 // महत्त्वाचे टप्पे",
+    chapter_04: "04 // निवडक प्रकल्प",
+    chapter_05: "05 // संपर्क साधा",
+    chip_sih: "SIH '24 विजेता",
+    scroll_cue: "खाली स्क्रोल करा",
 
     hero_badge: '<i class="fas fa-terminal"></i> LTM मध्ये Oracle JDE CNC &bull; Rupraj संस्थापक',
     hero_greeting: "नमस्कार, मी",
@@ -505,10 +664,6 @@ const TRANSLATIONS = {
     exp_ltm_period: "नोव्हेंबर 2025 - सध्या | Oracle JDE CNC",
     exp_ltm_desc:
       "Oracle JD Edwards EnterpriseOne CNC प्रशासन, एंटरप्राइझ एन्व्हायर्नमेंट व्यवस्थापन, पॅकेज डिप्लॉयमेंट, सिस्टिम हेल्थ आणि Oracle आधारित उपायांवर काम.",
-    exp_rupraj_title: 'Rupraj <span class="org-note">(MSME नोंदणीकृत)</span>',
-    exp_rupraj_period: "2026 - सध्या | संस्थापक व प्रमुख डेव्हलपर",
-    exp_rupraj_desc:
-      "उद्यम-नोंदणीकृत स्वतंत्र वेब स्टुडिओ (UDYAM-MH-23-0456834) — फाउंडेशन, सेलिब्रेशन प्लॅटफॉर्म (WishSite) आणि व्यवसायांसाठी कस्टम वेबसाइट्सची निर्मिती.",
     exp_ih_title: "इनोव्हेशन्स हब नाशिक",
     exp_ih_period: "जानेवारी 2024 | AWS / DevOps इंटर्न",
     exp_ih_desc:
@@ -594,7 +749,11 @@ const TRANSLATIONS = {
     badge_ngo: "NGO क्लायंट",
     badge_wellness: "वेलनेस अ‍ॅप",
     badge_creative: "क्रिएटिव्ह प्लॅटफॉर्म",
+    hl_udyam: "उद्यम MSME",
+    hl_multilang: "EN / मराठी / हिन्दी",
+    hl_worldwide: "जागतिक स्टुडिओ",
     btn_visit_site: "लाइव्ह साइट पहा",
+    btn_case_study: "सविस्तर माहिती",
 
     proj_rupraj_role: "संस्थापक व प्रमुख डेव्हलपर &bull; UDYAM-MH-23-0456834",
     proj_rupraj_title: "Rupraj &mdash; स्वतंत्र वेब स्टुडिओ",
@@ -644,8 +803,8 @@ const TRANSLATIONS = {
       'नाशिकमध्ये आवड व कोडसह डिझाइन केलेले &bull; <a href="https://rupraj.co.in" target="_blank" rel="noopener noreferrer" class="footer-link">Rupraj</a> द्वारे समर्थित',
     resume_tooltip: "रिझ्युमे डाउनलोड करा",
 
-    theme_to_light: "लाइट थीम सुरू करा",
-    theme_to_dark: "डार्क थीम सुरू करा",
+    theme_to_light: "रॉयल लाइट थीम सुरू करा",
+    theme_to_dark: "सायबर डार्क थीम सुरू करा",
     cert_preview_prefix: "प्रमाणपत्र प्रीव्यू",
     cert_desc_label: "वर्णन",
     cert_details_label: "तपशील",
@@ -676,6 +835,73 @@ const TRANSLATIONS = {
           "जारीकर्ता: महाराष्ट्र राज्य जलतरण संघटना<br>स्पर्धा: २ किमी आणि ५ किमी समुद्री पोहणे<br>वर्ष: 2022, 2023<br>श्रेणी: ओपन वॉटर जलतरण",
       },
     },
+    project_cases: {
+      rupraj: {
+        domain: "rupraj.co.in • MSME UDYAM-MH-23-0456834",
+        title: "Rupraj — स्वतंत्र वेब स्टुडिओ",
+        summary:
+          "भारत सरकारच्या MSME उद्यम अंतर्गत नोंदणीकृत स्वतंत्र वेब स्टुडिओ, जो NGO, सेलिब्रेशन्स आणि व्यवसायांसाठी वेगवान व कस्टम वेबसाइट्स बनवतो.",
+        highlights: [
+          "अधिकृत उद्यम नोंदणी (NIC 62012 - वेब-पेज डिझायनिंग).",
+          "लाइट/डार्क थीम आणि इंग्रजी, मराठी व हिंदी भाषा समर्थन.",
+          "प्रेम फाउंडेशन नाशिक आणि WishSite निर्मिती करणारा स्टुडिओ.",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "SEO & Schema", "Multilingual", "Cloudflare"],
+        url: "https://rupraj.co.in",
+      },
+      wishsite: {
+        domain: "wishsite.in • Rupraj उत्पादन",
+        title: "WishSite — इंटरअ‍ॅक्टिव्ह सेलिब्रेशन्स",
+        summary:
+          "साध्या शुभेच्छा कार्डऐवजी खास वैयक्तिक वेब लिंक तयार करा — जिथे प्रियजन माइकने मेणबत्ती विझवू शकतात, फुगे फोडू शकतात आणि लपवलेले फोटो व संदेश पाहू शकतात.",
+        highlights: [
+          "मोबाइल समर्थनासह रिअल-टाइम Web Audio API मेणबत्ती संवाद.",
+          "मोफत प्रीव्यू आणि खाते न काढता कायमस्वरूपी लिंक.",
+          "₹49 पासून एकवेळचे शुल्क व WhatsApp शेअरिंग.",
+        ],
+        tech: ["Web Audio API", "Interactive UI", "JavaScript", "WhatsApp Share", "EN / हिं"],
+        url: "https://wishsite.in",
+      },
+      prem: {
+        domain: "premfoundation.co.in • NGO क्लायंट",
+        title: "प्रेम फाउंडेशन नाशिक",
+        summary:
+          "2012 पासून ग्रामीण शिक्षण, महिला सक्षमीकरण आणि प्रेमांगण वृद्धाश्रमाच्या माध्यमातून समाजसेवा करणाऱ्या प्रेम फाउंडेशन नाशिकची अधिकृत वेबसाइट.",
+        highlights: [
+          "शिक्षण, उपजीविका आणि वृद्ध सेवेचे प्रभावी सादरीकरण.",
+          "देणगीदार व कुटुंबांसाठी मोबाइल-फ्रेंडली डिझाइन.",
+          "नाशिक स्थानिक शोधासाठी SEO अनुकूलित.",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "Responsive Design", "Local SEO"],
+        url: "https://premfoundation.co.in",
+      },
+      happitude: {
+        domain: "happitude.pages.dev • टीम कॅप्टिव्हेटर्स",
+        title: "Happitude — वेलनेस वेब अ‍ॅप",
+        summary:
+          "अमृतवाहिनी कॉलेज ऑफ इंजिनिअरिंगच्या टीम कॅप्टिव्हेटर्सने तयार केलेले इंटरअ‍ॅक्टिव्ह आनंद व मानसिक आरोग्य क्विझ अ‍ॅप.",
+        highlights: [
+          "इंटरअ‍ॅक्टिव्ह 'How Happy Are You?' स्व-मूल्यांकन क्विझ.",
+          "इनसाइट्स, उपक्रम, सुविचार आणि सकारात्मक टिप्स.",
+          "Cloudflare Pages द्वारे वेगवान ग्लोबल होस्टिंग.",
+        ],
+        tech: ["HTML5 / CSS3", "JavaScript", "Quiz Engine", "Cloudflare Pages"],
+        url: "https://happitude.pages.dev",
+      },
+      versecraft: {
+        domain: "versecraft.vercel.app • फुल-स्टॅक अ‍ॅप",
+        title: "VerseCraft — म्युझिक कोलेबोरेशन",
+        summary:
+          "संगीत निर्मिती व सहकार्यासाठी रिअल-टाइम इंटरफेसवर आधारित क्रिएटिव्ह प्लॅटफॉर्म.",
+        highlights: [
+          "React, Node.js आणि MongoDB वर आधारित फुल-स्टॅक रचना.",
+          "Socket.io द्वारे रिअल-टाइम सहयोग.",
+          "संगीतकारांसाठी सोपा व आधुनिक इंटरफेस.",
+        ],
+        tech: ["React", "Node.js", "MongoDB", "Express", "Socket.io"],
+        url: "https://versecraft.vercel.app",
+      },
+    },
   },
 };
 
@@ -699,20 +925,21 @@ try {
 /* ---------- Vanta.js Background Management ---------- */
 function getVantaColors(theme) {
   if (theme === "light") {
+    // Royal Sapphire + Antique Gold on Champagne Silk
     return {
-      netColor: 0x0077a8,
-      netBg: 0xf4f8fc,
-      dotsColor1: 0x0077a8,
-      dotsColor2: 0x7c3aed,
-      dotsBg: 0xf4f8fc,
+      netColor: 0x1d4ed8,
+      netBg: 0xfbf3e4,
+      dotsColor1: 0xc88a0a,
+      dotsColor2: 0x7e22ce,
+      dotsBg: 0xfbf3e4,
     };
   }
   return {
     netColor: 0x00d9ff,
-    netBg: 0x0a0a0f,
+    netBg: 0x070812,
     dotsColor1: 0x00d9ff,
     dotsColor2: 0x9d4edd,
-    dotsBg: 0x0a0a0f,
+    dotsBg: 0x070812,
   };
 }
 
@@ -735,9 +962,9 @@ function initVanta() {
         scaleMobile: 1.0,
         color: colors.netColor,
         backgroundColor: colors.netBg,
-        points: 14.0,
-        maxDistance: 24.0,
-        spacing: 20.0,
+        points: 13.0,
+        maxDistance: 23.0,
+        spacing: 21.0,
       });
     }
   } catch (e) {}
@@ -759,7 +986,7 @@ function initVanta() {
         color2: colors.dotsColor2,
         backgroundColor: colors.dotsBg,
         size: 3.0,
-        spacing: 40.0,
+        spacing: 42.0,
       });
     }
   } catch (e) {}
@@ -768,7 +995,6 @@ function initVanta() {
 function updateVantaTheme() {
   const colors = getVantaColors(currentTheme);
   let updated = false;
-
   try {
     if (vantaNetInstance && typeof vantaNetInstance.setOptions === "function") {
       vantaNetInstance.setOptions({
@@ -787,10 +1013,7 @@ function updateVantaTheme() {
   } catch (e) {
     updated = false;
   }
-
-  if (!updated) {
-    initVanta();
-  }
+  if (!updated) initVanta();
 }
 
 /* ---------- Theme Switcher ---------- */
@@ -812,15 +1035,13 @@ function applyTheme(theme, persist = true) {
     btn.setAttribute("title", label);
   }
   if (metaTheme) {
-    metaTheme.setAttribute("content", currentTheme === "dark" ? "#0a0a0f" : "#f4f8fc");
+    metaTheme.setAttribute("content", currentTheme === "dark" ? "#070812" : "#fbf3e4");
   }
-
   if (persist) {
     try {
       localStorage.setItem(STORAGE_THEME_KEY, currentTheme);
     } catch (e) {}
   }
-
   updateVantaTheme();
 }
 
@@ -838,14 +1059,14 @@ function runTypeWriter() {
   if (!el) return;
   const strings = TRANSLATIONS[currentLang].typed_strings;
   const currentString = strings[stringIndex % strings.length];
-  let delay = 90;
+  let delay = 85;
 
   if (isDeleting) {
     charIndex = Math.max(0, charIndex - 1);
-    delay = 42;
+    delay = 40;
   } else {
     charIndex = Math.min(currentString.length, charIndex + 1);
-    delay = 85;
+    delay = 82;
   }
 
   const text = currentString.substring(0, charIndex);
@@ -857,7 +1078,7 @@ function runTypeWriter() {
   } else if (isDeleting && charIndex === 0) {
     isDeleting = false;
     stringIndex = (stringIndex + 1) % strings.length;
-    delay = 380;
+    delay = 360;
   }
 
   typedTimer = setTimeout(runTypeWriter, delay);
@@ -874,9 +1095,7 @@ function applyLanguage(lang, persist = true) {
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    if (dict[key] !== undefined) {
-      el.innerHTML = dict[key];
-    }
+    if (dict[key] !== undefined) el.innerHTML = dict[key];
   });
 
   document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
@@ -887,18 +1106,14 @@ function applyLanguage(lang, persist = true) {
     }
   });
 
-  // Update toggle achievements button text preserving state
   const moreAchievements = document.getElementById("moreAchievements");
   const toggleBtn = document.getElementById("toggleAchievements");
   if (toggleBtn && moreAchievements) {
     const isActive = moreAchievements.classList.contains("active");
     const span = toggleBtn.querySelector("span");
-    if (span) {
-      span.textContent = isActive ? dict.btn_show_less : dict.btn_more_ach;
-    }
+    if (span) span.textContent = isActive ? dict.btn_show_less : dict.btn_more_ach;
   }
 
-  // Update current language indicator & active menu item
   const labelEl = document.getElementById("currentLangLabel");
   if (labelEl) labelEl.textContent = LANG_LABELS[lang];
 
@@ -906,7 +1121,6 @@ function applyLanguage(lang, persist = true) {
     opt.classList.toggle("active", opt.getAttribute("data-lang") === lang);
   });
 
-  // Refresh theme toggle tooltip in new language
   applyTheme(currentTheme, false);
 
   if (persist) {
@@ -950,6 +1164,7 @@ function setupProjectFilters() {
         const categories = (card.getAttribute("data-category") || "").split(" ");
         const match = filter === "all" || categories.includes(filter);
         card.classList.toggle("hidden-card", !match);
+        if (match) card.classList.add("revealed");
       });
     });
   });
@@ -981,8 +1196,8 @@ function setupCertificateModal() {
         <p><strong>${dict.cert_details_label}:</strong><br>${cert.details}</p>
       `;
       document.getElementById("certificateImageContainer").innerHTML = `
-        <div style="text-align: center; padding: 24px; background: var(--surface-soft); border-radius: var(--border-radius); border: 1px dashed var(--primary);">
-          <i class="fas fa-certificate" style="font-size: 3.6rem; color: var(--primary); margin-bottom: 14px;"></i>
+        <div style="text-align: center; padding: 24px; background: var(--surface-soft); border-radius: var(--border-radius); border: 1px dashed var(--card-border-hover);">
+          <i class="fas fa-certificate" style="font-size: 3.6rem; color: var(--gold); margin-bottom: 14px;"></i>
           <p style="color: var(--light); font-weight: 600;">${dict.cert_preview_prefix} &mdash; ${cert.title}</p>
           <p style="color: var(--gray); font-size: 0.86rem; margin-top: 8px; margin-bottom: 0;">${dict.cert_note}</p>
         </div>
@@ -998,21 +1213,214 @@ function setupCertificateModal() {
     if (e.target === modal) closeModal();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && modal.classList.contains("active")) {
-      closeModal();
+    if (e.key === "Escape" && modal.classList.contains("active")) closeModal();
+  });
+}
+
+/* ---------- Project Case-Study Modal ---------- */
+function setupProjectModal() {
+  const modal = document.getElementById("projectModal");
+  const closeBtn = document.getElementById("closeProjectModal");
+  const detailBtns = document.querySelectorAll(".project-detail-btn");
+  if (!modal) return;
+
+  function closeModal() {
+    modal.classList.remove("active");
+    document.body.style.overflow = "";
+  }
+
+  detailBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const id = btn.getAttribute("data-project");
+      const data = TRANSLATIONS[currentLang].project_cases[id];
+      if (!data) return;
+
+      document.getElementById("projectModalDomain").textContent = data.domain;
+      document.getElementById("projectModalTitle").textContent = data.title;
+      document.getElementById("projectModalSummary").textContent = data.summary;
+      document.getElementById("projectModalHighlights").innerHTML = data.highlights
+        .map(
+          (item) =>
+            `<div class="modal-hl-item"><i class="fas fa-star" aria-hidden="true"></i><span>${item}</span></div>`
+        )
+        .join("");
+      document.getElementById("projectModalTech").innerHTML = data.tech
+        .map((t) => `<span class="tech-tag">${t}</span>`)
+        .join("");
+      document.getElementById("projectModalLink").setAttribute("href", data.url);
+
+      modal.classList.add("active");
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeModal);
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("active")) closeModal();
+  });
+}
+
+/* ---------- Scroll Progress, Reveal Choreography & Counters ---------- */
+function setupScrollAnimations() {
+  const progressBar = document.getElementById("scrollProgress");
+  let ticking = false;
+
+  function updateProgress() {
+    if (progressBar) {
+      const scrollTop = window.scrollY;
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = maxScroll > 0 ? Math.min(100, (scrollTop / maxScroll) * 100) : 0;
+      progressBar.style.width = `${pct}%`;
     }
+    ticking = false;
+  }
+
+  window.addEventListener("scroll", () => {
+    if (!ticking) {
+      requestAnimationFrame(updateProgress);
+      ticking = true;
+    }
+  });
+  updateProgress();
+
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const revealEls = document.querySelectorAll("[data-reveal]");
+
+  if (prefersReduced || !("IntersectionObserver" in window)) {
+    revealEls.forEach((el) => el.classList.add("revealed"));
+    document.querySelectorAll("[data-timeline]").forEach((t) => t.classList.add("in-view"));
+    return;
+  }
+
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const delay = entry.target.getAttribute("data-reveal-delay") || 0;
+          entry.target.style.transitionDelay = `${delay}ms`;
+          entry.target.classList.add("revealed");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  revealEls.forEach((el) => revealObserver.observe(el));
+
+  // Animated timeline rail draw
+  const timelineObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.25 }
+  );
+  document.querySelectorAll("[data-timeline]").forEach((t) => timelineObserver.observe(t));
+
+  // Animated stat number counters
+  const counterObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = parseFloat(el.getAttribute("data-count") || "0");
+        const decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
+        const suffix = el.getAttribute("data-suffix") || "";
+        const duration = 1200;
+        const start = performance.now();
+
+        function step(now) {
+          const progress = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const val = (target * eased).toFixed(decimals);
+          el.textContent = `${val}${suffix}`;
+          if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+        observer.unobserve(el);
+      });
+    },
+    { threshold: 0.6 }
+  );
+  document.querySelectorAll("[data-count]").forEach((c) => counterObserver.observe(c));
+
+  // Active nav link highlighting
+  const sections = document.querySelectorAll("main section[id]");
+  const navItems = document.querySelectorAll(".nav-links a[data-nav]");
+  const navObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute("id");
+          navItems.forEach((a) =>
+            a.classList.toggle("active-link", a.getAttribute("data-nav") === id)
+          );
+        }
+      });
+    },
+    { threshold: 0.32 }
+  );
+  sections.forEach((sec) => navObserver.observe(sec));
+}
+
+/* ---------- 3D Card Tilt, Spotlight Glare & Ambient Cursor Glow ---------- */
+function setupInteractiveDepth() {
+  if (!window.matchMedia("(pointer: fine)").matches) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const cursorGlow = document.getElementById("cursorGlow");
+  if (cursorGlow) {
+    document.addEventListener("pointermove", (e) => {
+      cursorGlow.style.opacity = "0.75";
+      cursorGlow.style.left = `${e.clientX}px`;
+      cursorGlow.style.top = `${e.clientY}px`;
+    });
+    document.addEventListener("pointerleave", () => {
+      cursorGlow.style.opacity = "0";
+    });
+  }
+
+  document.querySelectorAll(".spotlight-card").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      card.style.setProperty("--mx", `${x}px`);
+      card.style.setProperty("--my", `${y}px`);
+
+      if (card.classList.contains("tilt-card")) {
+        const rotateY = ((x / rect.width) - 0.5) * 6;
+        const rotateX = ((y / rect.height) - 0.5) * -6;
+        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-6px)`;
+      }
+    });
+
+    card.addEventListener("pointerleave", () => {
+      if (card.classList.contains("tilt-card")) {
+        card.style.transform = "";
+      }
+    });
   });
 }
 
 /* ---------- Initialize Everything ---------- */
 document.addEventListener("DOMContentLoaded", () => {
-  // Apply saved/default language and theme
   applyLanguage(currentLang, false);
   setupAutoScrollingSkills();
   setupProjectFilters();
   setupCertificateModal();
+  setupProjectModal();
+  setupScrollAnimations();
+  setupInteractiveDepth();
 
-  // Theme toggle click
   const themeBtn = document.getElementById("themeToggleBtn");
   if (themeBtn) {
     themeBtn.addEventListener("click", () => {
@@ -1020,7 +1428,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Language switcher dropdown
   const langSwitcher = document.getElementById("langSwitcher");
   const langToggleBtn = document.getElementById("langToggleBtn");
   if (langSwitcher && langToggleBtn) {
@@ -1032,8 +1439,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     document.querySelectorAll(".lang-option").forEach((opt) => {
       opt.addEventListener("click", () => {
-        const chosen = opt.getAttribute("data-lang");
-        applyLanguage(chosen, true);
+        applyLanguage(opt.getAttribute("data-lang"), true);
         langSwitcher.classList.remove("open");
         langToggleBtn.setAttribute("aria-expanded", "false");
       });
@@ -1047,13 +1453,11 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Header scroll effect
   const header = document.getElementById("header");
   window.addEventListener("scroll", () => {
     if (header) header.classList.toggle("scrolled", window.scrollY > 50);
   });
 
-  // Mobile menu toggle
   const mobileMenuBtn = document.getElementById("mobileMenuBtn");
   const navLinks = document.getElementById("navLinks");
   if (mobileMenuBtn && navLinks) {
@@ -1074,7 +1478,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // More achievements toggle
   const toggleAchBtn = document.getElementById("toggleAchievements");
   const moreAch = document.getElementById("moreAchievements");
   if (toggleAchBtn && moreAch) {
@@ -1087,7 +1490,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Smooth scrolling for internal anchor links
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener("click", function (e) {
       const targetId = this.getAttribute("href");
@@ -1103,7 +1505,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Contact form feedback
   const contactForm = document.querySelector(".contact-form form");
   if (contactForm) {
     contactForm.addEventListener("submit", function () {
@@ -1131,7 +1532,7 @@ document.addEventListener("DOMContentLoaded", () => {
 window.addEventListener("load", () => {
   const loader = document.getElementById("loading");
   if (loader) {
-    setTimeout(() => loader.classList.add("hidden"), 350);
+    setTimeout(() => loader.classList.add("hidden"), 300);
   }
   initVanta();
 });
