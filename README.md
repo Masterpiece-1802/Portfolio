@@ -18,11 +18,12 @@ https://mohitshirsath.pages.dev
 - **Multilingual (EN / HI / MR)** — Full client-side switching between English (default), Hindi (`हिन्दी`), and Marathi (`मराठी`) with `Noto Sans Devanagari` typography.
 - **Custom Geometric Tech Logo & Favicon Suite** — Scalable inline SVG logo + `favicon.svg`, multi-size `favicon.ico`, PNG app icons, and updated `site.webmanifest`.
 - **Enhanced Projects Showcase** — Filterable cards with custom banners, status indicators, and live links for:
-  - [Rupraj](https://rupraj.co.in) — Independent Web Studio (MSME Udyam `UDYAM-MH-23-0456834`)
-  - [WishSite](https://wishsite.in) — Interactive celebration wish-sites platform
-  - [Prem Foundation Nashik](https://premfoundation.co.in) — NGO community & elderly care website
-  - [Happitude](https://happitude.pages.dev) — Happiness quiz & mental wellness web app
-  - [VerseCraft](https://versecraft.vercel.app) — Creative music collaboration platform
+  - [Rupraj](https://rupraj.co.in/) — Independent Web Studio (MSME Udyam `UDYAM-MH-23-0456834`)
+  - [WishSite](https://wishsite.in/) — Interactive celebration wish-sites platform
+  - [Rupraj Collection](https://ruprajcollection.pages.dev/) — Handmade woolen rangoli e-commerce storefront
+  - [VerseCraft](https://versecraft.pages.dev/) — Literary atelier for shayari, ghazals & poetry
+  - [Prem Foundation Nashik](https://premfoundation.co.in/) — NGO community & elderly care website
+  - [Happitude](https://happitude.pages.dev/) — Happiness quiz & mental wellness web app
 - **SEO & Rich Results** — Google Search Console verification tags, canonical URL, `hreflang` alternates, Open Graph & Twitter Cards, unified Schema.org JSON-LD `@graph` (`WebSite`, `ProfilePage`, `Person`, `Organization`, `ItemList`, `BreadcrumbList`, `FAQPage`), `robots.txt`, and `sitemap.xml`.
 
 ---

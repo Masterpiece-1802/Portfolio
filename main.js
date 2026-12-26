@@ -151,12 +151,10 @@ const TRANSLATIONS = {
     status_web: "Web Project",
     badge_msme: "MSME Registered",
     badge_product: "Rupraj Product",
+    badge_ecommerce: "E-Commerce Store",
     badge_ngo: "NGO Client",
     badge_wellness: "Wellness App",
-    badge_creative: "Creative Platform",
-    hl_udyam: "Udyam MSME",
-    hl_multilang: "EN / मराठी / हिन्दी",
-    hl_worldwide: "Worldwide Studio",
+    badge_creative: "Literary Atelier",
     btn_visit_site: "Visit Live Site",
     btn_case_study: "Case Study",
 
@@ -168,6 +166,10 @@ const TRANSLATIONS = {
     proj_wish_title: "WishSite",
     proj_wish_desc:
       "Create personal, interactive wish-sites for birthdays, anniversaries, and milestones — blow out a candle with your mic, pop balloons, reveal photos & hidden messages. Free preview with one-time pricing starting at ₹49.",
+    proj_col_meta: "Handmade Storefront by Rupraj",
+    proj_col_title: "Rupraj Collection",
+    proj_col_desc:
+      "E-commerce storefront showcasing 51 handcrafted, washable & reusable woolen rangolis from Nashik — complete with live stock badges, cart & quick view, order tracking, WhatsApp checkout, and EN / हिं / म support.",
     proj_prem_meta: "Community & Elderly Care",
     proj_prem_title: "Prem Foundation Nashik",
     proj_prem_desc:
@@ -176,10 +178,10 @@ const TRANSLATIONS = {
     proj_hap_title: "Happitude",
     proj_hap_desc:
       'An interactive happiness and mental wellness web app ("How Happy Are You?") featuring a self-assessment quiz, practical mood-boosting insights, activities, curated quotes, and daily positivity tips.',
-    proj_verse_meta: "Full-Stack App",
+    proj_verse_meta: "Shayari, Ghazals & Poetry Studio",
     proj_verse_title: "VerseCraft",
     proj_verse_desc:
-      "A creative platform for music composition and collaboration. Allows users to create, share, and collaborate on musical projects with an intuitive real-time interface.",
+      "A literary atelier to craft, illustrate, recite, and share museum-grade shayari, ghazals, nazms, and poetry across English, Hinglish, Hindi, Urdu (Nastaliq), and Marathi — with AI Muse, semantic mood search, and live Mehfil rooms.",
 
     contact_title: "Get In Touch",
     contact_subtitle:
@@ -255,10 +257,10 @@ const TRANSLATIONS = {
         highlights: [
           "Official MSME Micro Enterprise registration (NIC 62012 - Web-page designing).",
           "Built with Light/Dark theming and English, Marathi & Hindi language support.",
-          "Flagship studio behind Prem Foundation Nashik and WishSite.",
+          "Flagship studio behind Rupraj Collection, WishSite, VerseCraft & Prem Foundation Nashik.",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "SEO & Schema", "Multilingual", "Cloudflare"],
-        url: "https://rupraj.co.in",
+        url: "https://rupraj.co.in/",
       },
       wishsite: {
         domain: "wishsite.in • Rupraj Product",
@@ -271,7 +273,20 @@ const TRANSLATIONS = {
           "Simple one-time pricing starting at ₹49 with WhatsApp & social sharing.",
         ],
         tech: ["Web Audio API", "Interactive UI", "JavaScript", "WhatsApp Share", "EN / हिं"],
-        url: "https://wishsite.in",
+        url: "https://wishsite.in/",
+      },
+      ruprajcollection: {
+        domain: "ruprajcollection.pages.dev • E-Commerce Store",
+        title: "Rupraj Collection — Handmade Woolen Rangoli",
+        summary:
+          "A full e-commerce storefront crafted by Rupraj for handmade, washable & reusable woolen rangolis from Nashik — featuring 51 artisanal designs including Lakshmi Pavle, Swastik Chaurang covers, Umbra Patti runners, and 4-ft mandalas.",
+        highlights: [
+          "51 handcrafted designs with live stock badges, quick view, and shopping cart.",
+          "Order tracking, returns/shipping policies, and WhatsApp order assistance.",
+          "Full English, Hindi & Marathi switching with free Pan-India delivery on ₹999+.",
+        ],
+        tech: ["E-Commerce UI", "Live Stock & Cart", "EN / हिं / म", "Cloudflare Pages"],
+        url: "https://ruprajcollection.pages.dev/",
       },
       prem: {
         domain: "premfoundation.co.in • NGO Client",
@@ -284,7 +299,7 @@ const TRANSLATIONS = {
           "Search-optimized metadata for strong local Nashik discoverability.",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "Responsive Design", "Local SEO"],
-        url: "https://premfoundation.co.in",
+        url: "https://premfoundation.co.in/",
       },
       happitude: {
         domain: "happitude.pages.dev • Team Captivators",
@@ -297,20 +312,20 @@ const TRANSLATIONS = {
           "Fast global static delivery powered by Cloudflare Pages.",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "Quiz Engine", "Cloudflare Pages"],
-        url: "https://happitude.pages.dev",
+        url: "https://happitude.pages.dev/",
       },
       versecraft: {
-        domain: "versecraft.vercel.app • Full-Stack App",
-        title: "VerseCraft — Music Collaboration",
+        domain: "versecraft.pages.dev • Literary Atelier",
+        title: "VerseCraft — Shayari, Ghazals & Poetry",
         summary:
-          "A collaborative creative workspace concept built for composing, organizing, and sharing musical ideas together in real time with a clean modern interface.",
+          "A museum-grade literary atelier crafted by Rupraj to write, illustrate, recite, and share shayari, ghazals, nazms, and poetry across English, Hinglish, Hindi (Devanagari), Urdu (Nastaliq), and Marathi — completely free on the web.",
         highlights: [
-          "Full-stack architecture connecting React frontend with Node.js & MongoDB.",
-          "Designed for real-time collaborative sessions via Socket.io.",
-          "Intuitive project management tailored to music creators.",
+          "Interactive Canvas Studio for framing verses into shareable art.",
+          "Free AI Muse assistant and Vectorize semantic mood search.",
+          "Live Mehfil poetry rooms supporting 5 scripts and languages.",
         ],
-        tech: ["React", "Node.js", "MongoDB", "Express", "Socket.io"],
-        url: "https://versecraft.vercel.app",
+        tech: ["Canvas Studio", "AI Muse", "Vector Mood Search", "Live Mehfil", "Cloudflare Pages"],
+        url: "https://versecraft.pages.dev/",
       },
     },
   },
@@ -450,12 +465,10 @@ const TRANSLATIONS = {
     status_web: "वेब प्रोजेक्ट",
     badge_msme: "MSME पंजीकृत",
     badge_product: "Rupraj उत्पाद",
+    badge_ecommerce: "ई-कॉमर्स स्टोर",
     badge_ngo: "NGO क्लाइंट",
     badge_wellness: "वेलनेस ऐप",
-    badge_creative: "क्रिएटिव प्लेटफॉर्म",
-    hl_udyam: "उद्यम MSME",
-    hl_multilang: "EN / मराठी / हिन्दी",
-    hl_worldwide: "वैश्विक स्टूडियो",
+    badge_creative: "साहित्यिक स्टूडियो",
     btn_visit_site: "लाइव साइट देखें",
     btn_case_study: "विवरण देखें",
 
@@ -467,6 +480,10 @@ const TRANSLATIONS = {
     proj_wish_title: "WishSite",
     proj_wish_desc:
       "जन्मदिन, सालगिरह और खास मौकों के लिए व्यक्तिगत इंटरैक्टिव विश-साइट बनाएँ — माइक से मोमबत्ती बुझाएँ, गुब्बारे फोड़ें, फ़ोटो और छुपे संदेश दिखाएँ। मुफ़्त प्रीव्यू, ₹49 से एकमुश्त मूल्य।",
+    proj_col_meta: "Rupraj द्वारा हस्तनिर्मित स्टोर",
+    proj_col_title: "Rupraj Collection",
+    proj_col_desc:
+      "नाशिक की 51 हस्तनिर्मित, धोने योग्य और पुनः उपयोगी ऊनी रंगोलियों का ई-कॉमर्स स्टोर — लाइव स्टॉक बैज, कार्ट, क्विक व्यू, ऑर्डर ट्रैकिंग, WhatsApp ऑर्डर और EN / हिं / म भाषा समर्थन के साथ।",
     proj_prem_meta: "सामुदायिक और वृद्ध सेवा",
     proj_prem_title: "प्रेम फाउंडेशन नाशिक",
     proj_prem_desc:
@@ -475,10 +492,10 @@ const TRANSLATIONS = {
     proj_hap_title: "Happitude",
     proj_hap_desc:
       'एक इंटरैक्टिव खुशी और मानसिक स्वास्थ्य वेब ऐप ("How Happy Are You?") — क्विज़, मूड बेहतर करने की गतिविधियाँ, प्रेरक उद्धरण और सकारात्मक सुझावों के साथ।',
-    proj_verse_meta: "फुल-स्टैक ऐप",
+    proj_verse_meta: "शायरी, ग़ज़ल और कविता स्टूडियो",
     proj_verse_title: "VerseCraft",
     proj_verse_desc:
-      "संगीत रचना और सहयोग के लिए एक क्रिएटिव प्लेटफॉर्म, जो उपयोगकर्ताओं को रीयल-टाइम इंटरफ़ेस पर संगीत प्रोजेक्ट बनाने और साझा करने की सुविधा देता है।",
+      "अंग्रेज़ी, हिंग्लिश, हिन्दी, उर्दू (नस्तलीक़) और मराठी में शानदार शायरी, ग़ज़ल, नज़्म और कविता रचने, सजाने और साझा करने का साहित्यिक स्टूडियो — AI Muse, मूड सर्च और लाइव महफ़िल रूम के साथ।",
 
     contact_title: "संपर्क करें",
     contact_subtitle:
@@ -548,10 +565,10 @@ const TRANSLATIONS = {
         highlights: [
           "आधिकारिक उद्यम पंजीकरण (NIC 62012 - वेब-पेज डिज़ाइनिंग)।",
           "लाइट/डार्क थीम और अंग्रेज़ी, मराठी व हिन्दी भाषा समर्थन।",
-          "प्रेम फाउंडेशन नाशिक और WishSite के पीछे का प्रमुख स्टूडियो।",
+          "Rupraj Collection, WishSite, VerseCraft और प्रेम फाउंडेशन नाशिक के पीछे का प्रमुख स्टूडियो।",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "SEO & Schema", "Multilingual", "Cloudflare"],
-        url: "https://rupraj.co.in",
+        url: "https://rupraj.co.in/",
       },
       wishsite: {
         domain: "wishsite.in • Rupraj उत्पाद",
@@ -564,10 +581,23 @@ const TRANSLATIONS = {
           "₹49 से एकमुश्त मूल्य, WhatsApp और सोशल शेयरिंग।",
         ],
         tech: ["Web Audio API", "Interactive UI", "JavaScript", "WhatsApp Share", "EN / हिं"],
-        url: "https://wishsite.in",
+        url: "https://wishsite.in/",
+      },
+      ruprajcollection: {
+        domain: "ruprajcollection.pages.dev • ई-कॉमर्स स्टोर",
+        title: "Rupraj Collection — हस्तनिर्मित ऊनी रंगोली",
+        summary:
+          "नाशिक की 51 हस्तनिर्मित, धोने योग्य और पुनः उपयोगी ऊनी रंगोलियों के लिए Rupraj द्वारा निर्मित ई-कॉमर्स स्टोर — लक्ष्मी पावले, चौरंग कवर, उंबरा पट्टी और 4-फीट मंडला डिज़ाइन के साथ।",
+        highlights: [
+          "लाइव स्टॉक बैज, क्विक व्यू और शॉपिंग कार्ट के साथ 51 डिज़ाइन।",
+          "ऑर्डर ट्रैकिंग, शिपिंग नीतियाँ और WhatsApp ऑर्डर सहायता।",
+          "EN / हिं / म भाषा समर्थन और ₹999+ पर मुफ़्त डिलीवरी।",
+        ],
+        tech: ["E-Commerce UI", "Live Stock & Cart", "EN / हिं / म", "Cloudflare Pages"],
+        url: "https://ruprajcollection.pages.dev/",
       },
       prem: {
-        domain: "premfoundation.co.in • NGO क्लाइंट",
+        domain: "premfoundation.co.in • NGO क्लायंट",
         title: "प्रेम फाउंडेशन नाशिक",
         summary:
           "2012 से ग्रामीण शिक्षा, महिला आजीविका और प्रेमांगण वृद्धाश्रम के ज़रिए समाज की सेवा करने वाले NGO प्रेम फाउंडेशन नाशिक की वेबसाइट।",
@@ -577,7 +607,7 @@ const TRANSLATIONS = {
           "नाशिक स्थानीय खोज के लिए SEO अनुकूलित।",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "Responsive Design", "Local SEO"],
-        url: "https://premfoundation.co.in",
+        url: "https://premfoundation.co.in/",
       },
       happitude: {
         domain: "happitude.pages.dev • टीम कैप्टिवेटर्स",
@@ -590,20 +620,20 @@ const TRANSLATIONS = {
           "Cloudflare Pages पर तेज़ ग्लोबल होस्टिंग।",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "Quiz Engine", "Cloudflare Pages"],
-        url: "https://happitude.pages.dev",
+        url: "https://happitude.pages.dev/",
       },
       versecraft: {
-        domain: "versecraft.vercel.app • फुल-स्टैक ऐप",
-        title: "VerseCraft — म्यूज़िक कोलेबोरेशन",
+        domain: "versecraft.pages.dev • साहित्यिक स्टूडियो",
+        title: "VerseCraft — शायरी, ग़ज़ल और कविता",
         summary:
-          "संगीत रचनाओं को रीयल-टाइम में बनाने, साझा करने और सहयोगात्मक रूप से प्रबंधित करने का क्रिएटिव प्लेटफॉर्म।",
+          "अंग्रेज़ी, हिंग्लिश, हिन्दी (देवनागरी), उर्दू (नस्तलीक़) और मराठी में शायरी, ग़ज़ल, नज़्म और कविता लिखने, सजाने और साझा करने के लिए Rupraj द्वारा निर्मित साहित्यिक स्टूडियो।",
         highlights: [
-          "React, Node.js और MongoDB आधारित फुल-स्टैक आर्किटेक्चर।",
-          "Socket.io द्वारा रीयल-टाइम सहयोग।",
-          "संगीत निर्माताओं के लिए सरल इंटरफ़ेस।",
+          "कविताओं को कलात्मक कार्ड में ढालने वाला इंटरैक्टिव Canvas Studio।",
+          "मुफ़्त AI Muse सहायक और सिमेंटिक मूड सर्च।",
+          "5 भाषाओं के समर्थन के साथ लाइव महफ़िल रूम।",
         ],
-        tech: ["React", "Node.js", "MongoDB", "Express", "Socket.io"],
-        url: "https://versecraft.vercel.app",
+        tech: ["Canvas Studio", "AI Muse", "Vector Mood Search", "Live Mehfil", "Cloudflare Pages"],
+        url: "https://versecraft.pages.dev/",
       },
     },
   },
@@ -743,12 +773,10 @@ const TRANSLATIONS = {
     status_web: "वेब प्रकल्प",
     badge_msme: "MSME नोंदणीकृत",
     badge_product: "Rupraj उत्पादन",
+    badge_ecommerce: "ई-कॉमर्स स्टोअर",
     badge_ngo: "NGO क्लायंट",
     badge_wellness: "वेलनेस अ‍ॅप",
-    badge_creative: "क्रिएटिव्ह प्लॅटफॉर्म",
-    hl_udyam: "उद्यम MSME",
-    hl_multilang: "EN / मराठी / हिन्दी",
-    hl_worldwide: "जागतिक स्टुडिओ",
+    badge_creative: "साहित्यिक स्टुडिओ",
     btn_visit_site: "लाइव्ह साइट पहा",
     btn_case_study: "सविस्तर माहिती",
 
@@ -760,6 +788,10 @@ const TRANSLATIONS = {
     proj_wish_title: "WishSite",
     proj_wish_desc:
       "वाढदिवस, लग्नाचे वाढदिवस आणि खास क्षणांसाठी वैयक्तिक इंटरअ‍ॅक्टिव्ह विश-साइट तयार करा — माइकने मेणबत्ती विझवा, फुगे फोडा, फोटो व लपवलेले संदेश दाखवा. मोफत प्रीव्यू, ₹49 पासून एकवेळचे शुल्क.",
+    proj_col_meta: "Rupraj निर्मित हस्तकला स्टोअर",
+    proj_col_title: "Rupraj Collection",
+    proj_col_desc:
+      "नाशिकमधील 51 हस्तनिर्मित, धुण्यायोग्य व पुनर्वापर करता येणाऱ्या लोकरीच्या रांगोळ्यांचे ई-कॉमर्स स्टोअर — लाइव्ह स्टॉक बॅज, कार्ट, क्विक व्ह्यू, ऑर्डर ट्रॅकिंग, WhatsApp ऑर्डर आणि EN / हिं / म समर्थनासह.",
     proj_prem_meta: "सामाजिक कार्य आणि वृद्ध सेवा",
     proj_prem_title: "प्रेम फाउंडेशन नाशिक",
     proj_prem_desc:
@@ -768,10 +800,10 @@ const TRANSLATIONS = {
     proj_hap_title: "Happitude",
     proj_hap_desc:
       'एक इंटरअ‍ॅक्टिव्ह आनंद व मानसिक आरोग्य वेब अ‍ॅप ("How Happy Are You?") — क्विझ, मन प्रसन्न करणारे उपक्रम, प्रेरणादायी सुविचार आणि उपयुक्त टिप्ससह.',
-    proj_verse_meta: "फुल-स्टॅक अ‍ॅप",
+    proj_verse_meta: "शायरी, गझल आणि कविता स्टुडिओ",
     proj_verse_title: "VerseCraft",
     proj_verse_desc:
-      "संगीत निर्मिती आणि सहकार्यासाठी एक क्रिएटिव्ह प्लॅटफॉर्म, जिथे वापरकर्ते रिअल-टाइम इंटरफेसवर संगीत प्रकल्प तयार आणि शेअर करू शकतात.",
+      "इंग्रजी, हिंग्लिश, हिंदी, उर्दू (नस्तलीक) आणि मराठी भाषांमध्ये शायरी, गझल, नझ्म आणि कविता लिहिण्यासाठी, सजवण्यासाठी व शेअर करण्यासाठी साहित्यिक स्टुडिओ — AI Muse, मूड सर्च आणि लाइव्ह महफिल रूमसह.",
 
     contact_title: "संपर्क साधा",
     contact_subtitle:
@@ -841,10 +873,10 @@ const TRANSLATIONS = {
         highlights: [
           "अधिकृत उद्यम नोंदणी (NIC 62012 - वेब-पेज डिझायनिंग).",
           "लाइट/डार्क थीम आणि इंग्रजी, मराठी व हिंदी भाषा समर्थन.",
-          "प्रेम फाउंडेशन नाशिक आणि WishSite निर्मिती करणारा स्टुडिओ.",
+          "Rupraj Collection, WishSite, VerseCraft आणि प्रेम फाउंडेशन नाशिक निर्मिती करणारा स्टुडिओ.",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "SEO & Schema", "Multilingual", "Cloudflare"],
-        url: "https://rupraj.co.in",
+        url: "https://rupraj.co.in/",
       },
       wishsite: {
         domain: "wishsite.in • Rupraj उत्पादन",
@@ -857,7 +889,20 @@ const TRANSLATIONS = {
           "₹49 पासून एकवेळचे शुल्क व WhatsApp शेअरिंग.",
         ],
         tech: ["Web Audio API", "Interactive UI", "JavaScript", "WhatsApp Share", "EN / हिं"],
-        url: "https://wishsite.in",
+        url: "https://wishsite.in/",
+      },
+      ruprajcollection: {
+        domain: "ruprajcollection.pages.dev • ई-कॉमर्स स्टोअर",
+        title: "Rupraj Collection — हस्तनिर्मित लोकरीच्या रांगोळ्या",
+        summary:
+          "नाशिकमधील 51 हस्तनिर्मित, धुण्यायोग्य व पुनर्वापर करण्यायोग्य लोकरीच्या रांगोळ्यांसाठी Rupraj निर्मित ई-कॉमर्स स्टोअर — लक्ष्मी पावले, स्वस्तिक चौरंग कव्हर, उंबरा पट्टी आणि 4-फूट मंडला डिझाइन्ससह.",
+        highlights: [
+          "लाइव्ह स्टॉक बॅज, क्विक व्ह्यू आणि शॉपिंग कार्टसह 51 डिझाइन्स.",
+          "ऑर्डर ट्रॅकिंग, शिपिंग धोरणे व WhatsApp ऑर्डर मदत.",
+          "EN / हिं / म भाषा समर्थन आणि ₹999+ वर मोफत डिलिव्हरी.",
+        ],
+        tech: ["E-Commerce UI", "Live Stock & Cart", "EN / हिं / म", "Cloudflare Pages"],
+        url: "https://ruprajcollection.pages.dev/",
       },
       prem: {
         domain: "premfoundation.co.in • NGO क्लायंट",
@@ -870,7 +915,7 @@ const TRANSLATIONS = {
           "नाशिक स्थानिक शोधासाठी SEO अनुकूलित.",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "Responsive Design", "Local SEO"],
-        url: "https://premfoundation.co.in",
+        url: "https://premfoundation.co.in/",
       },
       happitude: {
         domain: "happitude.pages.dev • टीम कॅप्टिव्हेटर्स",
@@ -883,20 +928,20 @@ const TRANSLATIONS = {
           "Cloudflare Pages द्वारे वेगवान ग्लोबल होस्टिंग.",
         ],
         tech: ["HTML5 / CSS3", "JavaScript", "Quiz Engine", "Cloudflare Pages"],
-        url: "https://happitude.pages.dev",
+        url: "https://happitude.pages.dev/",
       },
       versecraft: {
-        domain: "versecraft.vercel.app • फुल-स्टॅक अ‍ॅप",
-        title: "VerseCraft — म्युझिक कोलेबोरेशन",
+        domain: "versecraft.pages.dev • साहित्यिक स्टुडिओ",
+        title: "VerseCraft — शायरी, गझल आणि कविता",
         summary:
-          "संगीत निर्मिती व सहकार्यासाठी रिअल-टाइम इंटरफेसवर आधारित क्रिएटिव्ह प्लॅटफॉर्म.",
+          "इंग्रजी, हिंग्लिश, हिंदी (देवनागरी), उर्दू (नस्तलीक) आणि मराठीत शायरी, गझल, नझ्म आणि कविता लिहिण्यासाठी, सजवण्यासाठी व शेअर करण्यासाठी Rupraj निर्मित साहित्यिक स्टुडिओ.",
         highlights: [
-          "React, Node.js आणि MongoDB वर आधारित फुल-स्टॅक रचना.",
-          "Socket.io द्वारे रिअल-टाइम सहयोग.",
-          "संगीतकारांसाठी सोपा व आधुनिक इंटरफेस.",
+          "कवितांना कलात्मक कार्ड्समध्ये रूपांतरित करणारा Canvas Studio.",
+          "मोफत AI Muse सहाय्यक आणि सिमँटिक मूड सर्च.",
+          "5 भाषांच्या समर्थनासह लाइव्ह महफिल रूम.",
         ],
-        tech: ["React", "Node.js", "MongoDB", "Express", "Socket.io"],
-        url: "https://versecraft.vercel.app",
+        tech: ["Canvas Studio", "AI Muse", "Vector Mood Search", "Live Mehfil", "Cloudflare Pages"],
+        url: "https://versecraft.pages.dev/",
       },
     },
   },
@@ -1192,7 +1237,11 @@ function setupProjectFilters() {
         const categories = (card.getAttribute("data-category") || "").split(" ");
         const match = filter === "all" || categories.includes(filter);
         card.classList.toggle("hidden-card", !match);
-        if (match) card.classList.add("revealed");
+        card.style.transform = "";
+        if (match) {
+          card.style.transitionDelay = "0ms";
+          card.classList.add("revealed");
+        }
       });
     });
   });
